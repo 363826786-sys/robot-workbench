@@ -1,8 +1,35 @@
 {
-  "updated": "2026-12-09 10:45",
+  "updated": "2026-12-09 14:42",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 27,
+  "count": 30,
   "items": [
+    {
+      "title": "大晓机器人开源开悟世界模型 Kairos 3.2",
+      "summary": "大晓机器人发布并开源开悟世界模型 3.2（Kairos 3.2），称其为具身行业首个为物理智能体原生设计的世界动作基础模型，作为双脑协同中的 System 1 在端侧实时闭环运行。 🔗 阅读原文 via RoboHot · https://robohot.news/items/vqg3t0few3vkp8cvso3yziel1",
+      "source": "雷科技",
+      "category": "机器人模型",
+      "link": "https://robohot.news/items/vqg3t0few3vkp8cvso3yziel1",
+      "original": "https://www.leikeji.com/article/81038",
+      "published": "Wed, 09 Dec 2026 06:29:58 GMT"
+    },
+    {
+      "title": "零次方机器人完成数亿元融资，以Picking能力推进具身前置仓落地",
+      "summary": "零次方机器人近日完成新一轮数亿元融资，投资方包括清科产投、锡洲国际、卓源亚洲等，老股东同创伟业、力合基金、接力天使继续超额加注。公司已开源具身动作模型ZERITH-V2.5、Agentic框架ESI和千小时级真机数据集ZERITH-H1-1K，其中ZERITH-V2.5在LIBERO任务成功率达98.95%。 🔗 阅读原文 via RoboHot · https://robohot.news/items/w6uesf45mmy0isk69kwtyoqmy",
+      "source": "Zerith Robotics/零次方",
+      "category": "行业动态",
+      "link": "https://robohot.news/items/w6uesf45mmy0isk69kwtyoqmy",
+      "original": "https://www.zerith.com/news/122.html",
+      "published": "Tue, 08 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "title": "零次方开源具身动作模型ZERITH-V2.5、Agentic框架ESI与千小时真机数据集ZERITH-H1-1K",
+      "summary": "零次方发布并开源具身动作模型ZERITH-V2.5、Agentic自进化框架ESI，以及约1,129小时真机操作数据集ZERITH-H1-1K。 🔗 阅读原文 via RoboHot · https://robohot.news/items/d3hvnsd315cg590tcdd9dx4cb",
+      "source": "Zerith Robotics/零次方",
+      "category": "机器人模型",
+      "link": "https://robohot.news/items/d3hvnsd315cg590tcdd9dx4cb",
+      "original": "https://www.zerith.com/news/121.html",
+      "published": "Tue, 08 Dec 2026 16:00:00 GMT"
+    },
     {
       "title": "面向智能体机器人：机器人使用智能体的 harness 设计大规模研究",
       "summary": "该论文在八个仿真基准、六个 VLM 和 15 个 VLA/WAM 检查点上评估超过 47 万次 rollout，研究机器人使用智能体的 harness 设计。七组对照实验表明，有效 harness 需同时适配 VLM 与 VLA/WAM 的能力，明确 VLM 策略代码的结构、VLA 操作需要工具与策略代码辅助的环节，以及测试时引入 VLM 的时机。 🔗 阅读原文 via RoboHot · https://robohot.news/items/y3hi5zmti9hm1mlxvm8lmqi9a",
