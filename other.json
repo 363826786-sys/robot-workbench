@@ -1,0 +1,107 @@
+{
+  "updated": "2026-12-09 10:45",
+  "source": "RoboHot RSS https://robohot.news/feed.xml",
+  "count": 10,
+  "items": [
+    {
+      "title": "Ai2开源视觉语言模型Molmo 3，8B版11项能力超GPT-6 Astra",
+      "summary": "美国艾伦人工智能研究所（Ai2）发布并开源视觉语言模型Molmo 3，提供4B和8B两个版本，新增3D感知与定位能力，可估算物体距离、判断表面朝向、跨视角定位同一点并按文字描述定位分割物体。 🔗 阅读原文 via RoboHot · https://robohot.news/items/u7d7tstma3w0iq901ezdf8h64",
+      "source": "智东西",
+      "category": "机器人模型",
+      "link": "https://robohot.news/items/u7d7tstma3w0iq901ezdf8h64",
+      "original": "https://zhidx.com/p/617536.html",
+      "published": "Fri, 04 Dec 2026 11:15:11 GMT",
+      "score": 5
+    },
+    {
+      "title": "Tether 发布 VisionPsy2 端侧视觉语言模型，850M 版本在 26 项基准上超过更大模型",
+      "summary": "Tether AI Research 发布第二代端侧视觉语言模型 VisionPsy2，含 490M 和 850M 两个版本，均以 Apache 2.0 开放权重供研究和教育用途。 🔗 阅读原文 via RoboHot · https://robohot.news/items/cwq6lvjo2jf2ouxge8u0kdjuu",
+      "source": "Tether Investments",
+      "category": "机器人模型",
+      "link": "https://robohot.news/items/cwq6lvjo2jf2ouxge8u0kdjuu",
+      "original": "https://tether.io/news/tethers-850m-vision-ai-model-outscored-larger-google-and-liquid-ai-models-in-tests/",
+      "published": "Thu, 03 Dec 2026 13:00:00 GMT",
+      "score": 5
+    },
+    {
+      "title": "Fauna Robotics 开源 fauna-lab，公开 Sprout 行走策略训练配方与仿真环境",
+      "summary": "Fauna Robotics 发布开源仓库 fauna-lab，包含训练 Sprout 行走的策略配方、仿真环境和 USD、URDF、MJCF 格式的机器人模型，任何人都能在仿真中用强化学习训练运动策略。 🔗 阅读原文 via RoboHot · https://robohot.news/items/qw5z5y87zmi4dzj7afskb9zj6",
+      "source": "Fauna Robotics",
+      "category": "机器人产品",
+      "link": "https://robohot.news/items/qw5z5y87zmi4dzj7afskb9zj6",
+      "original": "https://faunarobotics.com/news/introducing-fauna-lab",
+      "published": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "score": 5
+    },
+    {
+      "title": "NVIDIA 发布开源 Aerial Sense，用 5G 信号实现目标检测与定位",
+      "summary": "NVIDIA 发布开源产品组合 Aerial Sense，可从 5G 及未来 6G 信号中提取信息，在无专用雷达硬件的情况下检测、跟踪和定位物体，包含软件、开发者工具、数据集和示例应用。 🔗 阅读原文 via RoboHot · https://robohot.news/items/omsdhq86y8wct8x15bepelp49",
+      "source": "NVIDIA",
+      "category": "机器人产品",
+      "link": "https://robohot.news/items/omsdhq86y8wct8x15bepelp49",
+      "original": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "published": "Tue, 01 Dec 2026 10:00:52 GMT",
+      "score": 5
+    },
+    {
+      "title": "安川电机开售双腕AI机器人MOTOMAN NEXT-NHC10DE",
+      "summary": "安川电机开始销售人机协作型双腕AI机器人MOTOMAN NEXT-NHC10DE，左右各7轴加腰部1轴共15轴，单臂可搬质量10kg、最大臂展1091mm。该机采用新开发扭矩传感器提升碰撞反应速度，并以躯干内置摄像头和关节扭矩传感器结合视觉与力觉，应对工件位置状态变化和需要力控的作业。控制器YNX1000标准搭载AI运行环境，作为开放平台可接入客户与合作伙伴自有技术，主要用于包装、组装等双臂作业。 🔗 阅读原文 via RoboHot · https://robohot.news/items/xy4770no1f40ncctlpussccn1",
+      "source": "Yaskawa",
+      "category": "机器人产品",
+      "link": "https://robohot.news/items/xy4770no1f40ncctlpussccn1",
+      "original": "https://www.yaskawa.co.jp/newsrelease/product/1850260",
+      "published": "Tue, 01 Dec 2026 05:00:34 GMT",
+      "score": 5
+    },
+    {
+      "title": "商务部对腿式机器人实施出口管制，哪些公司会受影响",
+      "summary": "商务部、海关总署11月30日发布2026年第63号公告，对部分腿式机器人相关物项实施出口管制，12月29日起实施，出口流程改为先批后出。公告设七项整机参数触发线，并对最大扭矩超200牛·米且扭矩密度超100牛·米/公斤的一体化关节设限，同时纳入四类软件和十类技术。 🔗 阅读原文 via RoboHot · https://robohot.news/items/bqo4z77g7muc29k1ys1g5nw1y",
+      "source": "钛媒体",
+      "category": "行业动态",
+      "link": "https://robohot.news/items/bqo4z77g7muc29k1ys1g5nw1y",
+      "original": "https://www.tmtpost.com/8223844.html",
+      "published": "Tue, 01 Dec 2026 02:35:00 GMT",
+      "score": 5
+    },
+    {
+      "title": "TouchWAM：统一格式的触觉灵巧世界动作模型",
+      "summary": "TouchWAM 提出用三种统一格式整合跨本体、跨手型和跨触觉传感器的数据，并在视频-动作扩散骨干上加入触觉流，预测未来视频、动作与触觉潜变量。模型在 8048 小时统一数据上预训练，在 HandsOn Core-50 上达到 43.0%（对比最强基线 29.1%），在十项真实任务上成功率 60.1%（对比 45.8%）。作者同时发布数据、检查点、基础设施、格式规范和编码器。 🔗 阅读原文 via RoboHot · https://robohot.news/items/f558hwvw9wmd13fns1f6myx01",
+      "source": "arXiv cs.RO",
+      "category": "论文",
+      "link": "https://robohot.news/items/f558hwvw9wmd13fns1f6myx01",
+      "original": "https://arxiv.org/abs/2612.09653",
+      "published": "Tue, 08 Dec 2026 05:00:00 GMT",
+      "score": 3
+    },
+    {
+      "title": "康耐视以约5亿美元完成对RealSense的收购",
+      "summary": "美国证券交易委员会备案文件显示，康耐视于12月1日完成对机器人深度相机公司RealSense的收购，对价约5亿美元，资金来自现有现金和投资。签约时另有3年5650万美元员工留任现金计划和约5000万美元限制性股票单元，不计入收购对价。RealSense保留品牌作为独立业务单元直接向康耐视CEO汇报，两家公司2027年内基本分开运营。 🔗 阅读原文 via RoboHot · https://robohot.news/items/shr8syfy5tgirer01redhor6u",
+      "source": "OFweek Robotics",
+      "category": "行业动态",
+      "link": "https://robohot.news/items/shr8syfy5tgirer01redhor6u",
+      "original": "https://robot.ofweek.com/2026-12/ART-8321201-12003-30714890.html",
+      "published": "Thu, 03 Dec 2026 07:35:00 GMT",
+      "score": 3
+    },
+    {
+      "title": "Cognex 完成收购 RealSense，双方 CEO 发公开信说明整合安排",
+      "summary": "Cognex 已完成对 RealSense 的收购，两家公司 CEO 联合发布公开信宣布这一消息。RealSense 的深度感知与空间感知能力将与 Cognex 45 年的机器视觉积累结合，覆盖从部件检测到仓库导航的视觉需求；RealSense 生态目前约有 2 万名开发者和超过 100 万台相机销量。 🔗 阅读原文 via RoboHot · https://robohot.news/items/edqwaozn6og9wwg9ba5vtak4w",
+      "source": "RealSense",
+      "category": "行业动态",
+      "link": "https://robohot.news/items/edqwaozn6og9wwg9ba5vtak4w",
+      "original": "https://www.realsenseai.com/news-insights/news/a-letter-from-the-ceos-of-cognex-and-realsense/",
+      "published": "Wed, 02 Dec 2026 13:00:17 GMT",
+      "score": 3
+    },
+    {
+      "title": "新石器获漱玉平民战略投资入股，推进L4级无人配送车医药仓到店补货",
+      "summary": "11月30日，新石器与漱玉平民宣布达成战略合作，漱玉平民以战略投资方式入股新石器，双方将推进L4级无人配送车在漱玉平民智慧仓网中的应用。新石器无人车将接入漱玉平民济南智慧医药物流中心调度体系，承接总仓至济南及周边门店的日常补货，并逐步拓展夜间急配、冷链试剂转运等场景。 🔗 阅读原文 via RoboHot · https://robohot.news/items/n36w8e5xef9anztxuhihzeaz4",
+      "source": "云启资本",
+      "category": "行业动态",
+      "link": "https://robohot.news/items/n36w8e5xef9anztxuhihzeaz4",
+      "original": "https://mp.weixin.qq.com/s/6kAWWeDhbc8yCZPF9sPsUw",
+      "published": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "score": 3
+    }
+  ]
+}

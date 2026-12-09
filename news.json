@@ -1,0 +1,223 @@
+{
+  "updated": "2026-12-09 10:45",
+  "source": "RoboHot RSS https://robohot.news/feed.xml",
+  "count": 27,
+  "items": [
+    {
+      "title": "面向智能体机器人：机器人使用智能体的 harness 设计大规模研究",
+      "summary": "该论文在八个仿真基准、六个 VLM 和 15 个 VLA/WAM 检查点上评估超过 47 万次 rollout，研究机器人使用智能体的 harness 设计。七组对照实验表明，有效 harness 需同时适配 VLM 与 VLA/WAM 的能力，明确 VLM 策略代码的结构、VLA 操作需要工具与策略代码辅助的环节，以及测试时引入 VLM 的时机。 🔗 阅读原文 via RoboHot · https://robohot.news/items/y3hi5zmti9hm1mlxvm8lmqi9a",
+      "source": "arXiv cs.RO",
+      "link": "https://robohot.news/items/y3hi5zmti9hm1mlxvm8lmqi9a",
+      "original": "https://arxiv.org/abs/2611.34778",
+      "published": "Tue, 08 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "title": "LoopVLN提出双脑架构，耦合推理与VLA执行循环用于视觉语言导航",
+      "summary": "LoopVLN提出一种双脑智能体视觉语言导航（VLN）架构，将外层高层推理循环与内层视觉-语言-动作（VLA）执行循环耦合，由紧凑VLA策略在局部子目标下闭环预测短动作块。 🔗 阅读原文 via RoboHot · https://robohot.news/items/x8ilp4zg2398ii9gvvp451nzq",
+      "source": "arXiv cs.RO",
+      "link": "https://robohot.news/items/x8ilp4zg2398ii9gvvp451nzq",
+      "original": "https://arxiv.org/abs/2612.08956",
+      "published": "Tue, 08 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "title": "物理感知重定向与分钟级运动跟踪在真实机器人上的实现",
+      "summary": "研究团队提出物理感知重定向加 InstantTrack 分钟级世界模型训练，在 Unitree G1 上实现全身运动跟踪。在目标机器人模型上做重定向把自穿透参考帧从 26.9% 降到 0.5%，训练 9 分钟后 48 段 LAFAN1 片段零失败，独立机器人模型扰动下 180 次仿真到仿真中存活 178 次。 🔗 阅读原文 via RoboHot · https://robohot.news/items/n207c8gowck6zbijkd5zlyuyv",
+      "source": "arXiv cs.RO",
+      "link": "https://robohot.news/items/n207c8gowck6zbijkd5zlyuyv",
+      "original": "https://arxiv.org/abs/2612.09601",
+      "published": "Tue, 08 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "title": "MuscleMan：人形机器人全身灵巧重物移动操作框架",
+      "summary": "MuscleMan 是一个约束感知的人形机器人全身灵巧移动操作框架，同时处理关节扭矩与电机热限制。该方法用双流策略架构融合预训练的全身与灵巧手先验，并在自动精修的约束感知参考动作上联合微调，微调时通过逐步控制屏障滤波或拉格朗日热成本约束考虑各身体与手指电机温度。 🔗 阅读原文 via RoboHot · https://robohot.news/items/lo6f4rttqo4kz5mpfikahwzoz",
+      "source": "arXiv cs.RO",
+      "link": "https://robohot.news/items/lo6f4rttqo4kz5mpfikahwzoz",
+      "original": "https://arxiv.org/abs/2612.10181",
+      "published": "Tue, 08 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "title": "K9D-v2 提出不依赖示教的机器人操作架构，在 LIBERO-PRO 上达到 93.8%",
+      "summary": "K9D-v2 提出一种仅基于 grounding 的机器人操作架构，不使用机器人示教数据、不在 LIBERO 数据上训练，在官方 LIBERO-PRO 协议（200 个任务、每个任务 50 个官方初始状态、共 10000 个回合）上达到 93.80%，比已发表的最佳 VLA 结果（73%）高 20 多个百分点。 🔗 阅读原文 via RoboHot · https://robohot.news/items/lfdkvmm893es7rdu4ncxd4yvy",
+      "source": "arXiv cs.RO",
+      "link": "https://robohot.news/items/lfdkvmm893es7rdu4ncxd4yvy",
+      "original": "https://arxiv.org/abs/2612.08663",
+      "published": "Tue, 08 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "title": "LinearEWM：线性时间动作条件具身世界模型作为机器人模拟器",
+      "summary": "LinearEWM 是一个视频世界模型，可根据末端执行器位姿与夹爪状态序列预测头部相机和两个腕部相机的下一帧画面，作为机器人操作的快速闭环模拟器。其统一机器人动作编码 URAE 以约 0.2 倍主干参数的轻量适配器，把动作条件注入预训练视频 Transformer，并配合 Sana Video 2.0 混合注意力主干与四步蒸馏实现闭环视频生成。 🔗 阅读原文 via RoboHot · https://robohot.news/items/katchxw72k53brzx4jqq40r2a",
+      "source": "arXiv cs.RO",
+      "link": "https://robohot.news/items/katchxw72k53brzx4jqq40r2a",
+      "original": "https://arxiv.org/abs/2612.10559",
+      "published": "Tue, 08 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "title": "AnyWM：一个世界模型读取任意 VLA 轨迹以预判遮挡目标运动",
+      "summary": "AnyWM 是一个独立世界模型，只读取 VLA 输出的动作轨迹，就能让任意 VLA 操作暂时被遮挡的移动目标，且无需修改 VLA 本身。其核心 Trajectory Intent Decomposer 把轨迹拆成短运动片段，并按片段运动选择共享专家，使未见过的 VLA 轨迹也能零样本理解。 🔗 阅读原文 via RoboHot · https://robohot.news/items/efnbl2tcoz3xx1t1oe9hojcdf",
+      "source": "arXiv cs.RO",
+      "link": "https://robohot.news/items/efnbl2tcoz3xx1t1oe9hojcdf",
+      "original": "https://arxiv.org/abs/2612.11135",
+      "published": "Tue, 08 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "title": "WE-Dream：16B人形世界-动作基础模型，用潜在动作预训练与路由注意力实现全身控制",
+      "summary": "作者提出WE-Dream，一个16B参数的人形世界-动作基础模型，通过潜在动作预训练把最多1万小时人类第一视角视频中的经验迁移到全身控制，并用路由注意力支持不生成未来视频的高效纯动作推理。 🔗 阅读原文 via RoboHot · https://robohot.news/items/b7nyekvb4ft5rptb9qwwtlfn9",
+      "source": "arXiv cs.RO",
+      "link": "https://robohot.news/items/b7nyekvb4ft5rptb9qwwtlfn9",
+      "original": "https://arxiv.org/abs/2612.10741",
+      "published": "Tue, 08 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "title": "NVIDIA 在 NeurIPS 开放 Nemotron、Cosmos、Alpamayo 2 Edge 与 GR00T 2 等模型",
+      "summary": "NVIDIA 在 NeurIPS 上展示并开放多类模型，包括面向机器人的 20 亿参数视觉-语言-动作模型 Alpamayo 2 Edge 和世界动作模型 GR00T 2。 🔗 阅读原文 via RoboHot · https://robohot.news/items/n35tn5rrlh5xag7s74e7xi83g",
+      "source": "NVIDIA",
+      "link": "https://robohot.news/items/n35tn5rrlh5xag7s74e7xi83g",
+      "original": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "published": "Mon, 07 Dec 2026 22:09:17 GMT"
+    },
+    {
+      "title": "Spirit AI 开源具身基础模型 Spirit v1.8",
+      "summary": "Spirit AI 发布开源具身基础模型 Spirit v1.8，称在同等模型实验中用 500 小时预训练数据取得的预测误差低于 Spirit v1.5 用 5000 小时的结果。 🔗 阅读原文 via RoboHot · https://robohot.news/items/zx6jppywx525a2800pacon42i",
+      "source": "Robotics & Automation News",
+      "link": "https://robohot.news/items/zx6jppywx525a2800pacon42i",
+      "original": "https://roboticsandautomationnews.com/2026/12/07/spirit-ai-releases-open-source-model-to-improve-robot-learning-efficiency/108208/",
+      "published": "Mon, 07 Dec 2026 18:05:37 GMT"
+    },
+    {
+      "title": "Counterpoint：AGIBOT 2026 年第三季度人形机器人出货量全球第一，份额 28.8%",
+      "summary": "据 Counterpoint Research 数据，AGIBOT 在 2026 年第三季度以 28.8% 的份额保持全球人形机器人出货量第一，当季全球出货超过 16000 台，前三季度累计超过 38000 台。 🔗 阅读原文 via RoboHot · https://robohot.news/items/l5s8of261owpl0swxjidd1bo9",
+      "source": "AgiBot",
+      "link": "https://robohot.news/items/l5s8of261owpl0swxjidd1bo9",
+      "original": "https://www.agibot.com/news/newsroom/agibot-retains-global-lead-in-humanoid-robot-shi-8ud31f",
+      "published": "Mon, 07 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Sunday家庭机器人Memo进入20个家庭，完成1860件衣物折叠",
+      "summary": "美国具身智能公司Sunday公布家庭机器人Memo的首批真实家庭部署成果，今年秋天Memo进入20个此前未接触过的家庭，无需额外训练即可工作。数周内Memo累计执行121次衣物折叠任务、处理1860件衣物，99.8%的任务执行时间不需要人工遥操作，平均介入时长不足3分钟，且未出现硬件故障。部署使用Sunday自研的ACT-2模型，家庭成员的衣物分类偏好可直接作为模型输入，无需后训练或修改权重。 🔗 阅读原文 via RoboHot · https://robohot.news/items/gzlrk3las7lkfzz7zv2brh5hu",
+      "source": "机器人前瞻 · 微信公众号",
+      "link": "https://robohot.news/items/gzlrk3las7lkfzz7zv2brh5hu",
+      "original": "https://mp.weixin.qq.com/s?__biz=Mzk0NDU5NjMwMA==&amp;mid=2247496719&amp;idx=1&amp;sn=db4985eb6d6d7cfd3a33668af129be24&amp;chksm=c2fa04a7d594e10e9ad47e659ae3a7de8244dde8cab24a3574c29d3ec4cbda6c458cc50ab4d0&amp;scene=126&amp;sessionid=1796393506#rd",
+      "published": "Fri, 04 Dec 2026 07:24:40 GMT"
+    },
+    {
+      "title": "腾讯Robotics X联合发布具身架构Apexio-1.0：长程任务成功率95%，认知成本降低74%",
+      "summary": "腾讯Robotics X、福田实验室与混元团队联合发布分层具身架构Hy-Embodied-Apexio-1.0，由常驻感知行动层PerAction、按需介入的快慢认知层和反射式肢体执行层组成，并已开源代码与模型。 🔗 阅读原文 via RoboHot · https://robohot.news/items/iwtf6wg1b0a870a78bekeo91d",
+      "source": "量子位",
+      "link": "https://robohot.news/items/iwtf6wg1b0a870a78bekeo91d",
+      "original": "https://www.qbitai.com/2026/12/514888.html",
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Zeta0提出人形全身世界动作模型框架，联合预测场景与本体未来",
+      "summary": "同济大学与上海创智学院联培博士生陈以致提出人形全身世界动作模型框架Zeta0，在预测未来场景的同时显式预测29个实测关节的本体轨迹。在HumanoidArena七任务联合策略上，ζ0（GR00T）平均成功率从70.48%提升到79.52%，ζ0（Ψ0）从44.76%提升到63.57%。 🔗 阅读原文 via RoboHot · https://robohot.news/items/a3hxs9ivxu1d45dbmlaoawj0w",
+      "source": "深蓝AI · 微信公众号",
+      "link": "https://robohot.news/items/a3hxs9ivxu1d45dbmlaoawj0w",
+      "original": "https://mp.weixin.qq.com/s?__biz=MzY4NjA5NTgyMQ==&amp;mid=2247607014&amp;idx=2&amp;sn=4f8cc8548e6d2fcb43c548ddba220fe7&amp;chksm=f29a718ef3378942cf9c7d1645394c48e14b7bbfe6996db7c145cf8a713d3758d85c6f656c35&amp;scene=126&amp;sessionid=1796322603#rd",
+      "published": "Thu, 03 Dec 2026 09:32:00 GMT"
+    },
+    {
+      "title": "地平线机器人实验室连发LoFT、HoloBrain-0.5与HoloMotion-2三项基础模型",
+      "summary": "地平线机器人实验室在三周内公布三项基础模型：视频几何基础模型LoFT、具身操作基座模型HoloBrain-0.5和全身控制模型HoloMotion-2，分别面向空间几何感知、跨本体操作与人形全身控制。 🔗 阅读原文 via RoboHot · https://robohot.news/items/sirjpra0ij5y5kl02krep92z1",
+      "source": "雷科技",
+      "link": "https://robohot.news/items/sirjpra0ij5y5kl02krep92z1",
+      "original": "http://www.leikeji.com/article/80939",
+      "published": "Thu, 03 Dec 2026 07:02:04 GMT"
+    },
+    {
+      "title": "英伟达发布GR00T 2人形机器人动作模型与Alpamayo 2 Edge导航模型",
+      "summary": "英伟达在GTC大会上发布GR00T 2人形机器人动作模型和Alpamayo 2 Edge端侧导航模型。GR00T 2基于Cosmos世界模型，可从人类演示视频学习灵巧操作，仅需5次任务示范即可将目标任务成功率提升至95%。Alpamayo 2 Edge参数规模2B，把端到端感知导航能力迁移到人形、移动、四足机器人和工程车辆，面向矿山、工地、农田、仓储等非结构化环境。 🔗 阅读原文 via RoboHot · https://robohot.news/items/azklxyebmo1u5rnuw6gac95im",
+      "source": "中国机器人网 · 微信公众号",
+      "link": "https://robohot.news/items/azklxyebmo1u5rnuw6gac95im",
+      "original": "https://mp.weixin.qq.com/s?__biz=MjM5MTkzOTEwMA==&amp;mid=2652216728&amp;idx=1&amp;sn=b41930d75efba99626eee08d822c454d&amp;chksm=bcea1b085812d202ec236adb33f30d99d9ba283378e15af145b0b30b758998c405e48b060383&amp;scene=126&amp;sessionid=1796393826#rd",
+      "published": "Thu, 03 Dec 2026 01:00:00 GMT"
+    },
+    {
+      "title": "SageVLA-A2 发布：统一自回归推理实现零样本指令跟随",
+      "summary": "SageVLA-A2 是一个以统一任意到任意自回归推理为核心的具身基础模型，在单一自回归视觉-语言骨干内将长视觉历史、多模态具身推理与离散动作建模在共享 token 空间，并搭配轻量流匹配解码器实现低延迟连续控制。 🔗 阅读原文 via RoboHot · https://robohot.news/items/kdq0xc61tderwy5o3n8ruib1s",
+      "source": "HuggingFace Daily Papers",
+      "link": "https://robohot.news/items/kdq0xc61tderwy5o3n8ruib1s",
+      "original": "https://huggingface.co/papers/2612.06090",
+      "published": "Thu, 03 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Asylon Robotics 获美国空军数百万美元合同，将 Agility 的 Digit 人形机器人用于飞机检查",
+      "summary": "Asylon Robotics 获得美国空军数百万美元 SBIR Direct-to-Phase II 合同，将把 Agility 的 Digit 人形机器人引入飞机检查，项目为期 18 个月，在佐治亚州 Robins 空军基地的 Warner Robins 航空后勤综合体（WR-ALC）执行。 🔗 阅读原文 via RoboHot · https://robohot.news/items/ywt0lhgmris3b8fggsgfetqsl",
+      "source": "Agility Robotics",
+      "link": "https://robohot.news/items/ywt0lhgmris3b8fggsgfetqsl",
+      "original": "https://www.agilityrobotics.com/content/asylon-robotics-wins-multi-million-dollar-u-s-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections",
+      "published": "Wed, 02 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "title": "NVIDIA 在 GTC 华盛顿发布人形机器人开放模型、导航模型与安全认证机器人芯片",
+      "summary": "NVIDIA 物理 AI 仿真副总裁 Rev Lebaredian 在 GTC 华盛顿宣布面向人形机器人和导航的新开放模型、一款通过安全认证的机器人芯片，以及与 Agile Robots 合作的研究型人形机器人。 🔗 阅读原文 via RoboHot · https://robohot.news/items/wregbqde7yq8ycqwdt1rzkcgq",
+      "source": "NVIDIA",
+      "link": "https://robohot.news/items/wregbqde7yq8ycqwdt1rzkcgq",
+      "original": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "published": "Wed, 02 Dec 2026 01:19:00 GMT"
+    },
+    {
+      "title": "Embo 发布 350 亿参数具身模型 Cortex，部分任务每小时成功 700 次",
+      "summary": "美国机器人大脑公司 Embo 发布 350 亿参数的具身模型 Cortex，采用统一多模态 Transformer 架构，公司称其为目前参数规模最大的具身模型。 🔗 阅读原文 via RoboHot · https://robohot.news/items/hl0b2zn69kstv08bo92v4eaem",
+      "source": "机器人前瞻 · 微信公众号",
+      "link": "https://robohot.news/items/hl0b2zn69kstv08bo92v4eaem",
+      "original": "https://mp.weixin.qq.com/s?__biz=Mzk0NDU5NjMwMA==&amp;mid=2247496565&amp;idx=1&amp;sn=62941592e20bb349d92164cc40a6c147&amp;chksm=c278d54ed7c33487d5bdbfa61af19d1f6999ee42bf68aa94522f1efffa09cfa46e465446006e&amp;scene=126&amp;sessionid=1796157145#rd",
+      "published": "Tue, 01 Dec 2026 10:31:33 GMT"
+    },
+    {
+      "title": "NVIDIA 发布 GR00T 2 世界动作模型与 Alpamayo 2 Edge 机器人模型",
+      "summary": "NVIDIA 在 GTC 华盛顿站发布基于 Cosmos 构建的开放世界动作模型 GR00T 2，可从人类视频和手持设备演示中学习灵巧技能并迁移到未练习过该任务的机器人上，支持持续数分钟的多步骤操作。 🔗 阅读原文 via RoboHot · https://robohot.news/items/jpp1mg3m0wsowho1bri0r66dv",
+      "source": "NVIDIA",
+      "link": "https://robohot.news/items/jpp1mg3m0wsowho1bri0r66dv",
+      "original": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "published": "Tue, 01 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "title": "OmniPiano发布高维连续控制基准：五只灵巧手弹钢琴，912个任务考验强化学习",
+      "summary": "加州大学伯克利分校、上海交通大学等机构研究者发布面向强化学习的高维连续控制基准OmniPiano，以钢琴演奏为核心任务家族，覆盖一只手到五只手、912个任务设置、36个RL基线算法和4个LLM智能体。 🔗 阅读原文 via RoboHot · https://robohot.news/items/mna3d0uanonpe0akd9zs1oyw1",
+      "source": "机器之心 · 微信公众号",
+      "link": "https://robohot.news/items/mna3d0uanonpe0akd9zs1oyw1",
+      "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077391&amp;idx=2&amp;sn=35c94cf341a0fab5daabc1eb016a1a77&amp;chksm=85856307e465dbbcdf8f7027f231e629bc9b5fe9f545850eb5832cfc94c93596bbe768cbdacd&amp;scene=126&amp;sessionid=1796153431#rd",
+      "published": "Tue, 01 Dec 2026 05:30:00 GMT"
+    },
+    {
+      "title": "小米发布 Xiaomi-Robotics-U1 具身多视角编辑模型",
+      "summary": "小米提出 Xiaomi-Robotics-U1，一个 34B 参数自回归模型，用多视角图像加指令完成保形替换、增删与空间移动等具身场景编辑。在 336 例基准上，其指令遵循得分为 6.75/10、多视角一致性为 6.54/10，在九个通用编辑器中最高。 🔗 阅读原文 via RoboHot · https://robohot.news/items/vcj14jefenimal49qa0d7ww7w",
+      "source": "HuggingFace Daily Papers",
+      "link": "https://robohot.news/items/vcj14jefenimal49qa0d7ww7w",
+      "original": "https://huggingface.co/papers/2612.01730",
+      "published": "Tue, 01 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "中国新出口管制拟限制机器人与一体化关节对美供应",
+      "summary": "中国商务部11月30日宣布扩大出口管制，将腿式机器人、轮式机器人及机器人一体化关节等“两用物项”纳入限制范围，措施年底前生效。规定针对不含电池重量超过65公斤的轮式与腿式机器人，以及具备无线电或卫星通信能力、可在极端高低温环境运行、或达到特定速度、行程、跳跃与攀爬性能的机器人。文章指出，这可能加大外国客户获取中国机器人供应链的难度，而特斯拉等美国公司仍在大量使用中国制造的机器人部件。 🔗 阅读原文 via RoboHot · https://robohot.news/items/gg55ti59cdl42zhjmicgtmixv",
+      "source": "Ars Technica",
+      "link": "https://robohot.news/items/gg55ti59cdl42zhjmicgtmixv",
+      "original": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "published": "Mon, 30 Nov 2026 22:07:30 GMT"
+    },
+    {
+      "title": "小米开源 4B 多模态模型 Xiaomi-Lens-0，支持一句话圈图与推理分割",
+      "summary": "小米发布并开源 4B 多模态模型 Xiaomi-Lens-0，以 Qwen3.5-4B 为基座，可完成指代定位、指代分割、推理分割、细粒度感知、具身指称与多示例定位六类视觉任务。 🔗 阅读原文 via RoboHot · https://robohot.news/items/y3lumfyfth3pnej0xvnxd2c0n",
+      "source": "智东西",
+      "link": "https://robohot.news/items/y3lumfyfth3pnej0xvnxd2c0n",
+      "original": "https://zhidx.com/p/615566.html",
+      "published": "Mon, 30 Nov 2026 11:37:35 GMT"
+    },
+    {
+      "title": "ROBOTIS 开放 CYCLO Studio，支持文本或视频生成机器人动作并完成训练部署",
+      "summary": "ROBOTIS 宣布 CYCLO Studio 开放，用户只需笔记本电脑即可开展人形机器人研究。平台支持用文字描述或上传视频生成机器人动作，再选择版本训练；提供模仿参考动作与 Locomotion 行走奔跑训练，可在浏览器内以 3D 运行模型并对比检查点，并支持部署到真实机器人、跟踪从迁移到安装的 Sim2Real 过程。动作还可发布到 Hub，并在 Marketplace 查找动作数据集。 🔗 阅读原文 via RoboHot · https://robohot.news/items/hhdk24dioibxrcqsj8rp527hy",
+      "source": "ROBOTIS · X",
+      "link": "https://robohot.news/items/hhdk24dioibxrcqsj8rp527hy",
+      "original": "https://x.com/ROBOTIS/status/2127342047455842703",
+      "published": "Mon, 30 Nov 2026 10:00:42 GMT"
+    },
+    {
+      "title": "大晓机器人联合南洋理工S-Lab推出可定制世界模型Mundo",
+      "summary": "大晓机器人联合南洋理工大学S-Lab推出可定制世界模型Mundo，可从少量真实场景图像构建可探索、可编程编辑、可物理交互的三维世界。Mundo用显式三维代理世界表示场景结构，由MuJoCo物理引擎计算物体运动与碰撞，再用视频扩散模型生成符合场景外观的画面。团队称重建一个环境约需10到20分钟，视频生成在八张A100 GPU、20步推理下约为每秒1.5帧，现阶段更适用于离线场景构建与训练数据生成。 🔗 阅读原文 via RoboHot · https://robohot.news/items/xcrz4ufyqaitdo35yr9bq7dxu",
+      "source": "机器之心 · 微信公众号",
+      "link": "https://robohot.news/items/xcrz4ufyqaitdo35yr9bq7dxu",
+      "original": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077215&amp;idx=2&amp;sn=90b2fa4aeec4b694dfafa4e7535fa1ef&amp;chksm=8534463de07fca2835d93e49b7b87038b280801c13e9b29d216243fea77c388b2fe9755aae5b&amp;scene=126&amp;sessionid=1796067022#rd",
+      "published": "Mon, 30 Nov 2026 07:55:53 GMT"
+    }
+  ]
+}
