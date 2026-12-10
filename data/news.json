@@ -1,8 +1,26 @@
 {
-  "updated": "2026-12-09 14:42",
+  "updated": "2026-12-10 19:25",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 30,
+  "count": 33,
   "items": [
+    {
+      "title": "破晓智能与哈工大（深圳）联合开源触觉灵巧操作模型TouchWAM",
+      "summary": "破晓智能与哈尔滨工业大学（深圳）杨朔教授团队联合发布并全栈开源触觉灵巧操作模型TouchWAM，基于8,048小时跨本体统一数据预训练。该模型在HandsOn（43.0%）、Bench2Dex（69.3%）、UniVTAC（93.0%）和DexJoCo（80.4%）四项仿真基准位列第一，并在双臂22自由度灵巧手平台的十项真机任务上取得60.1%平均成功率。 🔗 阅读原文 via RoboHot · https://robohot.news/items/s241c3azdqpt7eyp6trvv42m7",
+      "source": "量子位",
+      "category": "机器人模型",
+      "link": "https://robohot.news/items/s241c3azdqpt7eyp6trvv42m7",
+      "original": "https://www.qbitai.com/2026/12/516393.html",
+      "published": "Thu, 10 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Dexmate 与 Viam 发布开源模块，将 Vega 人形机器人接入标准 Viam API",
+      "summary": "Dexmate 与 Viam 发布开源 Viam 模块，把 Vega 人形机器人的双臂、头部、躯干、夹爪、底盘、相机、激光雷达、力/扭矩传感器和 IMU 映射为 Viam 标准组件，运行在真实硬件上。 🔗 阅读原文 via RoboHot · https://robohot.news/items/htr01pk2fedljf8s874pr8oqb",
+      "source": "Dexmate",
+      "category": "机器人产品",
+      "link": "https://robohot.news/items/htr01pk2fedljf8s874pr8oqb",
+      "original": "https://www.dexmate.com/blog/dexmate-vega-on-viam",
+      "published": "Wed, 09 Dec 2026 23:37:00 GMT"
+    },
     {
       "title": "大晓机器人开源开悟世界模型 Kairos 3.2",
       "summary": "大晓机器人发布并开源开悟世界模型 3.2（Kairos 3.2），称其为具身行业首个为物理智能体原生设计的世界动作基础模型，作为双脑协同中的 System 1 在端侧实时闭环运行。 🔗 阅读原文 via RoboHot · https://robohot.news/items/vqg3t0few3vkp8cvso3yziel1",
@@ -93,6 +111,15 @@
       "link": "https://robohot.news/items/b7nyekvb4ft5rptb9qwwtlfn9",
       "original": "https://arxiv.org/abs/2612.10741",
       "published": "Tue, 08 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "title": "Hy-Embodied-Apexio-1.0 发布常驻感知具身 X-agent",
+      "summary": "Hy-Embodied-Apexio-1.0 发布分层具身架构，将按需认知层与常驻感知动作核心解耦，通过自上而下委派和自下而上升级协同。模型在最多 30.6k 有效小时的跨本体机器人与人类数据上预训练，实机连续运行中达到与周期轮询相当的 95% 成功率，同时将 Cognition-Sys2 的输入 token 速率降低 74%，动作延迟为 7.8-28.1 ms。 🔗 阅读原文 via RoboHot · https://robohot.news/items/f92vrshjvat21bgglhtiuposr",
+      "source": "HuggingFace Daily Papers",
+      "category": "论文",
+      "link": "https://robohot.news/items/f92vrshjvat21bgglhtiuposr",
+      "original": "https://huggingface.co/papers/2612.13810",
+      "published": "Tue, 08 Dec 2026 00:00:00 GMT"
     },
     {
       "title": "NVIDIA 在 NeurIPS 开放 Nemotron、Cosmos、Alpamayo 2 Edge 与 GR00T 2 等模型",
