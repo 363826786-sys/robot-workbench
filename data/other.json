@@ -1,8 +1,18 @@
 {
-  "updated": "2026-12-10 19:25",
+  "updated": "2026-12-11 20:12",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 13,
+  "count": 16,
   "items": [
+    {
+      "title": "Black Forest Labs 以九位数收购苏黎世机器人学习公司 mimic robotics",
+      "summary": "Black Forest Labs 宣布以九位数金额收购苏黎世全栈机器人学习公司 mimic robotics，新团队将作为 Black Forest Labs Robotics 部门运营，专注通用机器人基础模型与面向工业部署的机器人。 🔗 阅读原文 via RoboHot · https://robohot.news/items/zwgpdmidh2rvovf2yxhyrev6t",
+      "source": "Robotics 24/7",
+      "category": "行业动态",
+      "link": "https://robohot.news/items/zwgpdmidh2rvovf2yxhyrev6t",
+      "original": "https://www.robotics247.com/article/black-forest-labs-acquires-mimic-robotics-in-nine-figure-deal",
+      "published": "Thu, 10 Dec 2026 17:27:00 GMT",
+      "score": 5
+    },
     {
       "title": "Ai2开源视觉语言模型Molmo 3，8B版11项能力超GPT-6 Astra",
       "summary": "美国艾伦人工智能研究所（Ai2）发布并开源视觉语言模型Molmo 3，提供4B和8B两个版本，新增3D感知与定位能力，可估算物体距离、判断表面朝向、跨视角定位同一点并按文字描述定位分割物体。 🔗 阅读原文 via RoboHot · https://robohot.news/items/u7d7tstma3w0iq901ezdf8h64",
@@ -34,16 +44,6 @@
       "score": 5
     },
     {
-      "title": "NVIDIA 发布开源 Aerial Sense，用 5G 信号实现目标检测与定位",
-      "summary": "NVIDIA 发布开源产品组合 Aerial Sense，可从 5G 及未来 6G 信号中提取信息，在无专用雷达硬件的情况下检测、跟踪和定位物体，包含软件、开发者工具、数据集和示例应用。 🔗 阅读原文 via RoboHot · https://robohot.news/items/omsdhq86y8wct8x15bepelp49",
-      "source": "NVIDIA",
-      "category": "机器人产品",
-      "link": "https://robohot.news/items/omsdhq86y8wct8x15bepelp49",
-      "original": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-      "published": "Tue, 01 Dec 2026 10:00:52 GMT",
-      "score": 5
-    },
-    {
       "title": "康耐视以约5亿美元完成对RealSense的收购",
       "summary": "美国证券交易委员会备案文件显示，康耐视于12月1日完成对机器人深度相机公司RealSense的收购，对价约5亿美元，资金来自现有现金和投资。签约时另有3年5650万美元员工留任现金计划和约5000万美元限制性股票单元，不计入收购对价。RealSense保留品牌作为独立业务单元直接向康耐视CEO汇报，两家公司2027年内基本分开运营。 🔗 阅读原文 via RoboHot · https://robohot.news/items/shr8syfy5tgirer01redhor6u",
       "source": "OFweek Robotics",
@@ -64,14 +64,14 @@
       "score": 3
     },
     {
-      "title": "新石器获漱玉平民战略投资入股，推进L4级无人配送车医药仓到店补货",
-      "summary": "11月30日，新石器与漱玉平民宣布达成战略合作，漱玉平民以战略投资方式入股新石器，双方将推进L4级无人配送车在漱玉平民智慧仓网中的应用。新石器无人车将接入漱玉平民济南智慧医药物流中心调度体系，承接总仓至济南及周边门店的日常补货，并逐步拓展夜间急配、冷链试剂转运等场景。 🔗 阅读原文 via RoboHot · https://robohot.news/items/n36w8e5xef9anztxuhihzeaz4",
-      "source": "云启资本",
-      "category": "行业动态",
-      "link": "https://robohot.news/items/n36w8e5xef9anztxuhihzeaz4",
-      "original": "https://mp.weixin.qq.com/s/6kAWWeDhbc8yCZPF9sPsUw",
-      "published": "Wed, 02 Dec 2026 05:00:00 GMT",
-      "score": 3
+      "title": "FORM-HOI 发布大规模 4D 人-物交互数据集与无标记标注流程",
+      "summary": "FORM-HOI 是一个大规模 4D 人-物交互数据集，包含 50 名受试者与 96 件日常物品交互的 43.6 小时多视角立体视频，采集过程不使用标记或可穿戴传感器。 🔗 阅读原文 via RoboHot · https://robohot.news/items/didtdbaozu4shlp8af9jrgw0t",
+      "source": "HuggingFace Daily Papers",
+      "category": "论文",
+      "link": "https://robohot.news/items/didtdbaozu4shlp8af9jrgw0t",
+      "original": "https://huggingface.co/papers/2612.15683",
+      "published": "Wed, 09 Dec 2026 00:00:00 GMT",
+      "score": 1
     },
     {
       "title": "ManiGuard 发布机器人操作安全评测基准与数据套件",
@@ -92,6 +92,36 @@
       "original": "https://x.com/GalbotRobotics/status/2128899884032155882",
       "published": "Fri, 04 Dec 2026 17:11:00 GMT",
       "score": 1
+    },
+    {
+      "title": "PyRUA-Coder 1.0：面向实时开放世界机器人操作的智能体模型",
+      "summary": "PyRUA-Coder 1.0 是一个 27B 的开放机器人操作智能体，完全在仿真中通过残差上下文蒸馏与强化学习训练。它用可执行代码统一动作、推理与记忆，在五个仿真基准上相比同等规模推理智能体 token 消耗降低 18-45 倍，单次推理约 1 秒。 🔗 阅读原文 via RoboHot · https://robohot.news/items/jf6k3kst2l2ojexuaukex9lfu",
+      "source": "HuggingFace Daily Papers",
+      "category": "论文",
+      "link": "https://robohot.news/items/jf6k3kst2l2ojexuaukex9lfu",
+      "original": "https://huggingface.co/papers/2612.17172",
+      "published": "Thu, 10 Dec 2026 00:00:00 GMT",
+      "score": 0
+    },
+    {
+      "title": "NVIDIA 发布开源 Aerial Sense，用 5G 信号实现目标检测与定位",
+      "summary": "NVIDIA 发布开源产品组合 Aerial Sense，可从 5G 及未来 6G 信号中提取信息，在无专用雷达硬件的情况下检测、跟踪和定位物体，包含软件、开发者工具、数据集和示例应用。 🔗 阅读原文 via RoboHot · https://robohot.news/items/omsdhq86y8wct8x15bepelp49",
+      "source": "NVIDIA",
+      "category": "机器人产品",
+      "link": "https://robohot.news/items/omsdhq86y8wct8x15bepelp49",
+      "original": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "published": "Tue, 01 Dec 2026 10:00:52 GMT",
+      "score": 5
+    },
+    {
+      "title": "新石器获漱玉平民战略投资入股，推进L4级无人配送车医药仓到店补货",
+      "summary": "11月30日，新石器与漱玉平民宣布达成战略合作，漱玉平民以战略投资方式入股新石器，双方将推进L4级无人配送车在漱玉平民智慧仓网中的应用。新石器无人车将接入漱玉平民济南智慧医药物流中心调度体系，承接总仓至济南及周边门店的日常补货，并逐步拓展夜间急配、冷链试剂转运等场景。 🔗 阅读原文 via RoboHot · https://robohot.news/items/n36w8e5xef9anztxuhihzeaz4",
+      "source": "云启资本",
+      "category": "行业动态",
+      "link": "https://robohot.news/items/n36w8e5xef9anztxuhihzeaz4",
+      "original": "https://mp.weixin.qq.com/s/6kAWWeDhbc8yCZPF9sPsUw",
+      "published": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "score": 3
     },
     {
       "title": "TouchAtlas 视触觉数据集与 TouchCompass 分层世界动作模型用于接触密集操作",

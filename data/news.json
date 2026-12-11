@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10 19:25",
+  "updated": "2026-12-11 20:12",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 33,
+  "count": 34,
   "items": [
     {
       "title": "破晓智能与哈工大（深圳）联合开源触觉灵巧操作模型TouchWAM",
@@ -29,6 +29,15 @@
       "link": "https://robohot.news/items/vqg3t0few3vkp8cvso3yziel1",
       "original": "https://www.leikeji.com/article/81038",
       "published": "Wed, 09 Dec 2026 06:29:58 GMT"
+    },
+    {
+      "title": "SpatialRT：面向具身仿真的纯 CUDA 渲染引擎，加速超过 200 倍",
+      "summary": "SpatialRT 是一个独立的纯 CUDA 渲染引擎，将物理与视觉渲染完全解耦，并配套城市级交互世界 SpatialWorld。它可编译静态几何与全局光照为共享的 O(1) GPU 场景缓存，支持 65,535 个并发世界、1.01M FPS，在多 GPU 集群上实现 342x-1,427x 的写实仿真加速。 🔗 阅读原文 via RoboHot · https://robohot.news/items/y0mq6s17rts9zmo8ozhiv0636",
+      "source": "HuggingFace Daily Papers",
+      "category": "论文",
+      "link": "https://robohot.news/items/y0mq6s17rts9zmo8ozhiv0636",
+      "original": "https://huggingface.co/papers/2612.14607",
+      "published": "Wed, 09 Dec 2026 00:00:00 GMT"
     },
     {
       "title": "零次方机器人完成数亿元融资，以Picking能力推进具身前置仓落地",
