@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-11 20:12",
+  "updated": "2026-12-12 20:25",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 34,
+  "count": 35,
   "items": [
+    {
+      "title": "HoloBrain-0.5 技术报告：跨本体 VLA 操作模型",
+      "summary": "HoloBrain-0.5 是一组面向多本体操作任务的视觉-语言-动作（VLA）模型，在统一动作空间中结合机器人状态、运动学结构与标定相机观测进行规划。模型在超过 1 万小时的真实机器人、仿真与人类操作数据上预训练，覆盖 15 类本体；离散策略在六个闭环仿真设置中收敛更快且平均成功率达 56.77%，高于连续策略的 49.71%。 🔗 阅读原文 via RoboHot · https://robohot.news/items/x1pg7do694r6f69f0ohbfyllz",
+      "source": "arXiv cs.RO",
+      "category": "论文",
+      "link": "https://robohot.news/items/x1pg7do694r6f69f0ohbfyllz",
+      "original": "https://arxiv.org/abs/2611.34449",
+      "published": "Fri, 11 Dec 2026 05:00:00 GMT"
+    },
     {
       "title": "破晓智能与哈工大（深圳）联合开源触觉灵巧操作模型TouchWAM",
       "summary": "破晓智能与哈尔滨工业大学（深圳）杨朔教授团队联合发布并全栈开源触觉灵巧操作模型TouchWAM，基于8,048小时跨本体统一数据预训练。该模型在HandsOn（43.0%）、Bench2Dex（69.3%）、UniVTAC（93.0%）和DexJoCo（80.4%）四项仿真基准位列第一，并在双臂22自由度灵巧手平台的十项真机任务上取得60.1%平均成功率。 🔗 阅读原文 via RoboHot · https://robohot.news/items/s241c3azdqpt7eyp6trvv42m7",

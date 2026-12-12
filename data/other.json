@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11 20:12",
+  "updated": "2026-12-12 20:25",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 16,
+  "count": 17,
   "items": [
     {
       "title": "Black Forest Labs 以九位数收购苏黎世机器人学习公司 mimic robotics",
@@ -34,16 +34,6 @@
       "score": 5
     },
     {
-      "title": "Fauna Robotics 开源 fauna-lab，公开 Sprout 行走策略训练配方与仿真环境",
-      "summary": "Fauna Robotics 发布开源仓库 fauna-lab，包含训练 Sprout 行走的策略配方、仿真环境和 USD、URDF、MJCF 格式的机器人模型，任何人都能在仿真中用强化学习训练运动策略。 🔗 阅读原文 via RoboHot · https://robohot.news/items/qw5z5y87zmi4dzj7afskb9zj6",
-      "source": "Fauna Robotics",
-      "category": "机器人产品",
-      "link": "https://robohot.news/items/qw5z5y87zmi4dzj7afskb9zj6",
-      "original": "https://faunarobotics.com/news/introducing-fauna-lab",
-      "published": "Wed, 02 Dec 2026 05:00:00 GMT",
-      "score": 5
-    },
-    {
       "title": "康耐视以约5亿美元完成对RealSense的收购",
       "summary": "美国证券交易委员会备案文件显示，康耐视于12月1日完成对机器人深度相机公司RealSense的收购，对价约5亿美元，资金来自现有现金和投资。签约时另有3年5650万美元员工留任现金计划和约5000万美元限制性股票单元，不计入收购对价。RealSense保留品牌作为独立业务单元直接向康耐视CEO汇报，两家公司2027年内基本分开运营。 🔗 阅读原文 via RoboHot · https://robohot.news/items/shr8syfy5tgirer01redhor6u",
       "source": "OFweek Robotics",
@@ -51,16 +41,6 @@
       "link": "https://robohot.news/items/shr8syfy5tgirer01redhor6u",
       "original": "https://robot.ofweek.com/2026-12/ART-8321201-12003-30714890.html",
       "published": "Thu, 03 Dec 2026 07:35:00 GMT",
-      "score": 3
-    },
-    {
-      "title": "Cognex 完成收购 RealSense，双方 CEO 发公开信说明整合安排",
-      "summary": "Cognex 已完成对 RealSense 的收购，两家公司 CEO 联合发布公开信宣布这一消息。RealSense 的深度感知与空间感知能力将与 Cognex 45 年的机器视觉积累结合，覆盖从部件检测到仓库导航的视觉需求；RealSense 生态目前约有 2 万名开发者和超过 100 万台相机销量。 🔗 阅读原文 via RoboHot · https://robohot.news/items/edqwaozn6og9wwg9ba5vtak4w",
-      "source": "RealSense",
-      "category": "行业动态",
-      "link": "https://robohot.news/items/edqwaozn6og9wwg9ba5vtak4w",
-      "original": "https://www.realsenseai.com/news-insights/news/a-letter-from-the-ceos-of-cognex-and-realsense/",
-      "published": "Wed, 02 Dec 2026 13:00:17 GMT",
       "score": 3
     },
     {
@@ -104,6 +84,46 @@
       "score": 0
     },
     {
+      "title": "TouchAtlas 视触觉数据集与 TouchCompass 分层世界动作模型用于接触密集操作",
+      "summary": "作者提出 TouchAtlas 大规模视触觉-语言-动作数据集，包含 105 个任务、26 种接触行为共 32,081 条多模态轨迹。基于该数据，作者提出 TouchCompass 分层视触觉世界动作建模方法，在执行与预测两个层面闭合触觉反馈回路。 🔗 阅读原文 via RoboHot · https://robohot.news/items/kssgq9su253okyti26v2atugc",
+      "source": "arXiv cs.RO",
+      "category": "论文",
+      "link": "https://robohot.news/items/kssgq9su253okyti26v2atugc",
+      "original": "https://arxiv.org/abs/2612.13532",
+      "published": "Wed, 09 Dec 2026 05:00:00 GMT",
+      "score": 0
+    },
+    {
+      "title": "OpenWAM：可组合世界-动作模型的开源框架",
+      "summary": "OpenWAM 是一个开源世界-动作建模框架，基于 Wan2.2-5B 在超过 1 万小时视频上做因果机器人视频预训练，再通过共享 Mixture-of-Transformers 架构接入动作专家，支持联合、先视频后动作、先动作后视频与解耦四种生成方式。 🔗 阅读原文 via RoboHot · https://robohot.news/items/at0z41kponvseus39sb84px1g",
+      "source": "arXiv cs.RO",
+      "category": "论文",
+      "link": "https://robohot.news/items/at0z41kponvseus39sb84px1g",
+      "original": "https://arxiv.org/abs/2610.07922",
+      "published": "Wed, 09 Dec 2026 05:00:00 GMT",
+      "score": 0
+    },
+    {
+      "title": "Fauna Robotics 开源 fauna-lab，公开 Sprout 行走策略训练配方与仿真环境",
+      "summary": "Fauna Robotics 发布开源仓库 fauna-lab，包含训练 Sprout 行走的策略配方、仿真环境和 USD、URDF、MJCF 格式的机器人模型，任何人都能在仿真中用强化学习训练运动策略。 🔗 阅读原文 via RoboHot · https://robohot.news/items/qw5z5y87zmi4dzj7afskb9zj6",
+      "source": "Fauna Robotics",
+      "category": "机器人产品",
+      "link": "https://robohot.news/items/qw5z5y87zmi4dzj7afskb9zj6",
+      "original": "https://faunarobotics.com/news/introducing-fauna-lab",
+      "published": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "score": 5
+    },
+    {
+      "title": "Cognex 完成收购 RealSense，双方 CEO 发公开信说明整合安排",
+      "summary": "Cognex 已完成对 RealSense 的收购，两家公司 CEO 联合发布公开信宣布这一消息。RealSense 的深度感知与空间感知能力将与 Cognex 45 年的机器视觉积累结合，覆盖从部件检测到仓库导航的视觉需求；RealSense 生态目前约有 2 万名开发者和超过 100 万台相机销量。 🔗 阅读原文 via RoboHot · https://robohot.news/items/edqwaozn6og9wwg9ba5vtak4w",
+      "source": "RealSense",
+      "category": "行业动态",
+      "link": "https://robohot.news/items/edqwaozn6og9wwg9ba5vtak4w",
+      "original": "https://www.realsenseai.com/news-insights/news/a-letter-from-the-ceos-of-cognex-and-realsense/",
+      "published": "Wed, 02 Dec 2026 13:00:17 GMT",
+      "score": 3
+    },
+    {
       "title": "NVIDIA 发布开源 Aerial Sense，用 5G 信号实现目标检测与定位",
       "summary": "NVIDIA 发布开源产品组合 Aerial Sense，可从 5G 及未来 6G 信号中提取信息，在无专用雷达硬件的情况下检测、跟踪和定位物体，包含软件、开发者工具、数据集和示例应用。 🔗 阅读原文 via RoboHot · https://robohot.news/items/omsdhq86y8wct8x15bepelp49",
       "source": "NVIDIA",
@@ -122,16 +142,6 @@
       "original": "https://mp.weixin.qq.com/s/6kAWWeDhbc8yCZPF9sPsUw",
       "published": "Wed, 02 Dec 2026 05:00:00 GMT",
       "score": 3
-    },
-    {
-      "title": "TouchAtlas 视触觉数据集与 TouchCompass 分层世界动作模型用于接触密集操作",
-      "summary": "作者提出 TouchAtlas 大规模视触觉-语言-动作数据集，包含 105 个任务、26 种接触行为共 32,081 条多模态轨迹。基于该数据，作者提出 TouchCompass 分层视触觉世界动作建模方法，在执行与预测两个层面闭合触觉反馈回路。 🔗 阅读原文 via RoboHot · https://robohot.news/items/kssgq9su253okyti26v2atugc",
-      "source": "arXiv cs.RO",
-      "category": "论文",
-      "link": "https://robohot.news/items/kssgq9su253okyti26v2atugc",
-      "original": "https://arxiv.org/abs/2612.13532",
-      "published": "Wed, 09 Dec 2026 05:00:00 GMT",
-      "score": 0
     },
     {
       "title": "安川电机开售双腕AI机器人MOTOMAN NEXT-NHC10DE",
