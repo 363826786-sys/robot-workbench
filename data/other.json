@@ -1,8 +1,18 @@
 {
-  "updated": "2026-12-13 18:10",
+  "updated": "2026-12-14 18:55",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 17,
+  "count": 19,
   "items": [
+    {
+      "title": "戴盟机器人完成数亿元战略轮融资",
+      "summary": "戴盟机器人近日完成数亿元战略轮融资，投资方包括某全球光模块龙头、鲲鹏资本、湖南能源集团等产业资本及国信资本、天启资本等机构，老股东国中资本超额追投。资金将用于触觉基础模型研发、Physical AI Data Infra 体系建设和全球市场生态拓展，公司还将于近期发布更大参数规模的原生触觉基础模型和融合通用大模型的 Agentic 精细操作框架。 🔗 阅读原文 via RoboHot · https://robohot.news/items/k2zj4rhseg8dpz5mgjy18e8a3",
+      "source": "戴盟机器人",
+      "category": "行业动态",
+      "link": "https://robohot.news/items/k2zj4rhseg8dpz5mgjy18e8a3",
+      "original": "https://www.dmrobot.com/news/267.html",
+      "published": "Sun, 13 Dec 2026 16:00:00 GMT",
+      "score": 5
+    },
     {
       "title": "Black Forest Labs 以九位数收购苏黎世机器人学习公司 mimic robotics",
       "summary": "Black Forest Labs 宣布以九位数金额收购苏黎世全栈机器人学习公司 mimic robotics，新团队将作为 Black Forest Labs Robotics 部门运营，专注通用机器人基础模型与面向工业部署的机器人。 🔗 阅读原文 via RoboHot · https://robohot.news/items/zwgpdmidh2rvovf2yxhyrev6t",
@@ -42,6 +52,16 @@
       "original": "https://robot.ofweek.com/2026-12/ART-8321201-12003-30714890.html",
       "published": "Thu, 03 Dec 2026 07:35:00 GMT",
       "score": 3
+    },
+    {
+      "title": "Lento 1.0 发布：基于 Qwen3.8-27B 的开放权重机器人智能体实现 0.89 秒端到端延迟",
+      "summary": "Lento 1.0 是一个基于 Qwen3.8-27B 的开放权重机器人使用智能体（RUA），在 6.6k 条轨迹上做纯仿真闭环 SFT，不使用强化学习或真机数据。 🔗 阅读原文 via RoboHot · https://robohot.news/items/l7nxlqg11aqilgbbyg9zbj0rg",
+      "source": "HuggingFace Daily Papers",
+      "category": "论文",
+      "link": "https://robohot.news/items/l7nxlqg11aqilgbbyg9zbj0rg",
+      "original": "https://huggingface.co/papers/2612.18627",
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "score": 1
     },
     {
       "title": "FORM-HOI 发布大规模 4D 人-物交互数据集与无标记标注流程",
