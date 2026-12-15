@@ -1,8 +1,18 @@
 {
-  "updated": "2026-12-14 18:55",
+  "updated": "2026-12-16 00:56",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 19,
+  "count": 20,
   "items": [
+    {
+      "title": "影溯科技开源 Real2Sim2Real 全链路系统 INSPATIO-R2S2R",
+      "summary": "影溯科技（InSpatio）发布并开源 Real2Sim2Real 全链路系统 INSPATIO-R2S2R，包含系统代码库、标准化仿真评测套件和 1000+ 物理过检的商超商品 3D 资产库。 🔗 阅读原文 via RoboHot · https://robohot.news/items/exugwlzf14f36dv18wt7saugc",
+      "source": "量子位",
+      "category": "机器人产品",
+      "link": "https://robohot.news/items/exugwlzf14f36dv18wt7saugc",
+      "original": "https://www.qbitai.com/2026/12/517350.html",
+      "published": "Tue, 15 Dec 2026 00:00:00 GMT",
+      "score": 5
+    },
     {
       "title": "戴盟机器人完成数亿元战略轮融资",
       "summary": "戴盟机器人近日完成数亿元战略轮融资，投资方包括某全球光模块龙头、鲲鹏资本、湖南能源集团等产业资本及国信资本、天启资本等机构，老股东国中资本超额追投。资金将用于触觉基础模型研发、Physical AI Data Infra 体系建设和全球市场生态拓展，公司还将于近期发布更大参数规模的原生触觉基础模型和融合通用大模型的 Agentic 精细操作框架。 🔗 阅读原文 via RoboHot · https://robohot.news/items/k2zj4rhseg8dpz5mgjy18e8a3",

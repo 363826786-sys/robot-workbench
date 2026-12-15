@@ -1,8 +1,26 @@
 {
-  "updated": "2026-12-14 18:55",
+  "updated": "2026-12-16 00:56",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 35,
+  "count": 37,
   "items": [
+    {
+      "title": "昆腾动力发布通用具身操作系统 Leap OS",
+      "summary": "昆腾动力发布通用具身操作系统 Leap OS，在部署前用大模型离线生成控制程序，运行时无需调用大模型即可实时抓取传送带上的包裹。Leap OS 在 RoboDojo-Sim 四项核心评测中平均得分 90.91 分，完全成功率 86.6%，五大维度总均分 91.04 分。该系统结合冻结 SAM 3 分割、主动三维几何重建与闭环异常恢复，并已在 UR12e 精密紧固件装配真机工位验证跨仓迁移。 🔗 阅读原文 via RoboHot · https://robohot.news/items/yjulz3b6r8p7q9my6qxb7vcb9",
+      "source": "云启资本",
+      "category": "机器人产品",
+      "link": "https://robohot.news/items/yjulz3b6r8p7q9my6qxb7vcb9",
+      "original": "https://mp.weixin.qq.com/s/8YuRQDVv75BYtnjqESqExg",
+      "published": "Mon, 14 Dec 2026 01:00:00 GMT"
+    },
+    {
+      "title": "DIRECT：以运动扩散实现文本驱动的人形机器人直接控制",
+      "summary": "DIRECT 提出一种文本驱动的人形机器人直接控制器，在运动空间中以运动扩散模型训练，省去独立跟踪策略。它结合去噪 Transformer、闭环本体感知动作头和 SuperMimic 式可微世界模型，训练算力较两阶段流程降低 1000 倍以上。 🔗 阅读原文 via RoboHot · https://robohot.news/items/t1svxtozgam8cfr44rcgwsyh6",
+      "source": "HuggingFace Daily Papers",
+      "category": "论文",
+      "link": "https://robohot.news/items/t1svxtozgam8cfr44rcgwsyh6",
+      "original": "https://huggingface.co/papers/2612.22772",
+      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
+    },
     {
       "title": "HoloBrain-0.5 技术报告：跨本体 VLA 操作模型",
       "summary": "HoloBrain-0.5 是一组面向多本体操作任务的视觉-语言-动作（VLA）模型，在统一动作空间中结合机器人状态、运动学结构与标定相机观测进行规划。模型在超过 1 万小时的真实机器人、仿真与人类操作数据上预训练，覆盖 15 类本体；离散策略在六个闭环仿真设置中收敛更快且平均成功率达 56.77%，高于连续策略的 49.71%。 🔗 阅读原文 via RoboHot · https://robohot.news/items/x1pg7do694r6f69f0ohbfyllz",
