@@ -1,8 +1,18 @@
 {
-  "updated": "2026-12-16 18:15",
+  "updated": "2026-12-17 11:25",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 20,
+  "count": 22,
   "items": [
+    {
+      "title": "Physical Intelligence发布机器人基础模型π₁，以Qwen3-8B为底并纳入动作预训练",
+      "summary": "Physical Intelligence发布新一代机器人基础模型π₁，将机器人动作直接纳入多模态预训练阶段，基础模型从谷歌Gemma系列换成阿里Qwen3-8B纯语言模型。 🔗 阅读原文 via RoboHot · https://robohot.news/items/qqdn7gitav4s1hz44jco31d1f",
+      "source": "量子位",
+      "category": "机器人模型",
+      "link": "https://robohot.news/items/qqdn7gitav4s1hz44jco31d1f",
+      "original": "https://www.qbitai.com/2026/12/517636.html",
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "score": 5
+    },
     {
       "title": "影溯科技开源 Real2Sim2Real 全链路系统 INSPATIO-R2S2R",
       "summary": "影溯科技（InSpatio）发布并开源 Real2Sim2Real 全链路系统 INSPATIO-R2S2R，包含系统代码库、标准化仿真评测套件和 1000+ 物理过检的商超商品 3D 资产库。 🔗 阅读原文 via RoboHot · https://robohot.news/items/exugwlzf14f36dv18wt7saugc",
@@ -54,13 +64,13 @@
       "score": 5
     },
     {
-      "title": "康耐视以约5亿美元完成对RealSense的收购",
-      "summary": "美国证券交易委员会备案文件显示，康耐视于12月1日完成对机器人深度相机公司RealSense的收购，对价约5亿美元，资金来自现有现金和投资。签约时另有3年5650万美元员工留任现金计划和约5000万美元限制性股票单元，不计入收购对价。RealSense保留品牌作为独立业务单元直接向康耐视CEO汇报，两家公司2027年内基本分开运营。 🔗 阅读原文 via RoboHot · https://robohot.news/items/shr8syfy5tgirer01redhor6u",
-      "source": "OFweek Robotics",
-      "category": "行业动态",
-      "link": "https://robohot.news/items/shr8syfy5tgirer01redhor6u",
-      "original": "https://robot.ofweek.com/2026-12/ART-8321201-12003-30714890.html",
-      "published": "Thu, 03 Dec 2026 07:35:00 GMT",
+      "title": "自变量机器人发布XRZero-G1全身移动操作方案，不依赖真机演示数据",
+      "summary": "自变量机器人发布新一代全身移动操作方案XRZero-G1，在目标任务后训练阶段不依赖真机演示，仅用人类穿戴便携设备录下的动作训练策略。团队在18项真实任务上做了740次真机测试，插电源、擦白板等任务平均成功率80.0%，六项桌面任务跨三款本体平均93.3%，八项全身移动任务配合少量人类纠错演示达到63.75%。 🔗 阅读原文 via RoboHot · https://robohot.news/items/p5sz6lrzllv0vfs4iyqmjzd7y",
+      "source": "爱范儿",
+      "category": "机器人模型",
+      "link": "https://robohot.news/items/p5sz6lrzllv0vfs4iyqmjzd7y",
+      "original": "https://www.ifanr.com/1702040?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+      "published": "Thu, 17 Dec 2026 03:00:46 GMT",
       "score": 3
     },
     {
@@ -92,6 +102,16 @@
       "original": "https://arxiv.org/abs/2608.17386",
       "published": "Tue, 08 Dec 2026 05:00:00 GMT",
       "score": 1
+    },
+    {
+      "title": "康耐视以约5亿美元完成对RealSense的收购",
+      "summary": "美国证券交易委员会备案文件显示，康耐视于12月1日完成对机器人深度相机公司RealSense的收购，对价约5亿美元，资金来自现有现金和投资。签约时另有3年5650万美元员工留任现金计划和约5000万美元限制性股票单元，不计入收购对价。RealSense保留品牌作为独立业务单元直接向康耐视CEO汇报，两家公司2027年内基本分开运营。 🔗 阅读原文 via RoboHot · https://robohot.news/items/shr8syfy5tgirer01redhor6u",
+      "source": "OFweek Robotics",
+      "category": "行业动态",
+      "link": "https://robohot.news/items/shr8syfy5tgirer01redhor6u",
+      "original": "https://robot.ofweek.com/2026-12/ART-8321201-12003-30714890.html",
+      "published": "Thu, 03 Dec 2026 07:35:00 GMT",
+      "score": 3
     },
     {
       "title": "Galbot 发布 RoboPSer 转笔操作研究，实机平均成功率达 98%",

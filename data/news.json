@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-16 18:15",
+  "updated": "2026-12-17 11:25",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 37,
+  "count": 38,
   "items": [
+    {
+      "title": "Agility Robotics 披露上市融资、客户部署与 Digit 5 进展",
+      "summary": "Agility Robotics 通过业务合并登陆纳斯达克（代码 AGLT），募集约 4.65 亿美元，并披露 GXO、AGCO 及美国空军等部署进展。公司称 Digit 5 已获超 3 亿美元多年期承诺订单，计划 2027 年上半年开放早期客户使用、年底全面可用。其具身 AI 技能库通过强化学习、仿真和人类示教持续扩展，Digit 5 将采用 NVIDIA IGX Thor 作为机载计算平台。 🔗 阅读原文 via RoboHot · https://robohot.news/items/ri1ovry7ud9ze7ty9vmjhcylf",
+      "source": "Agility Robotics",
+      "category": "行业动态",
+      "link": "https://robohot.news/items/ri1ovry7ud9ze7ty9vmjhcylf",
+      "original": "https://www.agilityrobotics.com/content/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai",
+      "published": "Tue, 15 Dec 2026 16:00:00 GMT"
+    },
     {
       "title": "昆腾动力发布通用具身操作系统 Leap OS",
       "summary": "昆腾动力发布通用具身操作系统 Leap OS，在部署前用大模型离线生成控制程序，运行时无需调用大模型即可实时抓取传送带上的包裹。Leap OS 在 RoboDojo-Sim 四项核心评测中平均得分 90.91 分，完全成功率 86.6%，五大维度总均分 91.04 分。该系统结合冻结 SAM 3 分割、主动三维几何重建与闭环异常恢复，并已在 UR12e 精密紧固件装配真机工位验证跨仓迁移。 🔗 阅读原文 via RoboHot · https://robohot.news/items/yjulz3b6r8p7q9my6qxb7vcb9",
