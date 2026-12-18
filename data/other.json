@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17 11:25",
+  "updated": "2026-12-18 10:36",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 22,
+  "count": 23,
   "items": [
     {
       "title": "Physical Intelligence发布机器人基础模型π₁，以Qwen3-8B为底并纳入动作预训练",
@@ -11,6 +11,16 @@
       "link": "https://robohot.news/items/qqdn7gitav4s1hz44jco31d1f",
       "original": "https://www.qbitai.com/2026/12/517636.html",
       "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "score": 5
+    },
+    {
+      "title": "Skild AI 发布 Steel 0.4.0，改进闭环机构仿真精度与吞吐",
+      "summary": "Skild AI 发布 Steel 0.4.0，在广义坐标求解器中加入稀疏直接求解器、闭环约束数值稳健性改进和大关节动力学加速，使闭环机构可直接仿真。在 20 个闭环机构上，Steel 峰值吞吐为 Kamino 的 8.7 倍，MuJoCo Warp 为 5.8 倍；在 4 个大关节基准上 Steel 为 MuJoCo Warp 的 4.3 倍。 🔗 阅读原文 via RoboHot · https://robohot.news/items/p78oe4kaqug4sl7x08816n2r7",
+      "source": "Skild AI",
+      "category": "机器人产品",
+      "link": "https://robohot.news/items/p78oe4kaqug4sl7x08816n2r7",
+      "original": "https://www.skild.ai/blogs/loops-of-steel",
+      "published": "Wed, 16 Dec 2026 16:00:00 GMT",
       "score": 5
     },
     {
@@ -54,16 +64,6 @@
       "score": 5
     },
     {
-      "title": "Tether 发布 VisionPsy2 端侧视觉语言模型，850M 版本在 26 项基准上超过更大模型",
-      "summary": "Tether AI Research 发布第二代端侧视觉语言模型 VisionPsy2，含 490M 和 850M 两个版本，均以 Apache 2.0 开放权重供研究和教育用途。 🔗 阅读原文 via RoboHot · https://robohot.news/items/cwq6lvjo2jf2ouxge8u0kdjuu",
-      "source": "Tether Investments",
-      "category": "机器人模型",
-      "link": "https://robohot.news/items/cwq6lvjo2jf2ouxge8u0kdjuu",
-      "original": "https://tether.io/news/tethers-850m-vision-ai-model-outscored-larger-google-and-liquid-ai-models-in-tests/",
-      "published": "Thu, 03 Dec 2026 13:00:00 GMT",
-      "score": 5
-    },
-    {
       "title": "自变量机器人发布XRZero-G1全身移动操作方案，不依赖真机演示数据",
       "summary": "自变量机器人发布新一代全身移动操作方案XRZero-G1，在目标任务后训练阶段不依赖真机演示，仅用人类穿戴便携设备录下的动作训练策略。团队在18项真实任务上做了740次真机测试，插电源、擦白板等任务平均成功率80.0%，六项桌面任务跨三款本体平均93.3%，八项全身移动任务配合少量人类纠错演示达到63.75%。 🔗 阅读原文 via RoboHot · https://robohot.news/items/p5sz6lrzllv0vfs4iyqmjzd7y",
       "source": "爱范儿",
@@ -102,6 +102,16 @@
       "original": "https://arxiv.org/abs/2608.17386",
       "published": "Tue, 08 Dec 2026 05:00:00 GMT",
       "score": 1
+    },
+    {
+      "title": "Tether 发布 VisionPsy2 端侧视觉语言模型，850M 版本在 26 项基准上超过更大模型",
+      "summary": "Tether AI Research 发布第二代端侧视觉语言模型 VisionPsy2，含 490M 和 850M 两个版本，均以 Apache 2.0 开放权重供研究和教育用途。 🔗 阅读原文 via RoboHot · https://robohot.news/items/cwq6lvjo2jf2ouxge8u0kdjuu",
+      "source": "Tether Investments",
+      "category": "机器人模型",
+      "link": "https://robohot.news/items/cwq6lvjo2jf2ouxge8u0kdjuu",
+      "original": "https://tether.io/news/tethers-850m-vision-ai-model-outscored-larger-google-and-liquid-ai-models-in-tests/",
+      "published": "Thu, 03 Dec 2026 13:00:00 GMT",
+      "score": 5
     },
     {
       "title": "康耐视以约5亿美元完成对RealSense的收购",

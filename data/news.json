@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17 11:25",
+  "updated": "2026-12-18 10:36",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 38,
+  "count": 39,
   "items": [
     {
       "title": "Agility Robotics 披露上市融资、客户部署与 Digit 5 进展",
@@ -11,6 +11,15 @@
       "link": "https://robohot.news/items/ri1ovry7ud9ze7ty9vmjhcylf",
       "original": "https://www.agilityrobotics.com/content/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai",
       "published": "Tue, 15 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "title": "Cosmos-Latent-Policy：以视频基础模型潜空间学习动作策略",
+      "summary": "Cosmos-Latent-Policy 提出两阶段框架，用约 1M 参数的可学习查询作为 Cosmos3-Nano 冻结视觉语言推理器与视频生成器之间的唯一条件接口，让策略直接利用世界模型的潜状态而无需生成视频。 🔗 阅读原文 via RoboHot · https://robohot.news/items/yil6qk6sq1bbutxyl20me9h19",
+      "source": "HuggingFace Daily Papers",
+      "category": "论文",
+      "link": "https://robohot.news/items/yil6qk6sq1bbutxyl20me9h19",
+      "original": "https://huggingface.co/papers/2612.23913",
+      "published": "Tue, 15 Dec 2026 00:00:00 GMT"
     },
     {
       "title": "昆腾动力发布通用具身操作系统 Leap OS",
