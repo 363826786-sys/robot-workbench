@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-18 10:36",
+  "updated": "2026-12-19 10:27",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 39,
+  "count": 40,
   "items": [
+    {
+      "title": "EgoCraft：将人类第一人称经验转化为机器人技能的 VLA 模型",
+      "summary": "EgoCraft 提出一套自动化数据处理流程，将第一人称人类视频转化为包含视觉序列、VQA 对和动作轨迹的训练语料，并据此预训练视觉-语言-动作模型。该模型在超过 100,000 小时的第一人称人类视频上预训练，在 RoboCasa365 上平均成功率为 58.56%，在 RoboCasa GR1 Tabletop 上为 87.08%。 🔗 阅读原文 via RoboHot · https://robohot.news/items/zy4tts8ssmzuad39wk621qpcg",
+      "source": "arXiv cs.RO",
+      "category": "论文",
+      "link": "https://robohot.news/items/zy4tts8ssmzuad39wk621qpcg",
+      "original": "https://arxiv.org/abs/2612.29351",
+      "published": "Fri, 18 Dec 2026 05:00:00 GMT"
+    },
     {
       "title": "Agility Robotics 披露上市融资、客户部署与 Digit 5 进展",
       "summary": "Agility Robotics 通过业务合并登陆纳斯达克（代码 AGLT），募集约 4.65 亿美元，并披露 GXO、AGCO 及美国空军等部署进展。公司称 Digit 5 已获超 3 亿美元多年期承诺订单，计划 2027 年上半年开放早期客户使用、年底全面可用。其具身 AI 技能库通过强化学习、仿真和人类示教持续扩展，Digit 5 将采用 NVIDIA IGX Thor 作为机载计算平台。 🔗 阅读原文 via RoboHot · https://robohot.news/items/ri1ovry7ud9ze7ty9vmjhcylf",

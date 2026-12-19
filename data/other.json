@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18 10:36",
+  "updated": "2026-12-19 10:27",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 23,
+  "count": 24,
   "items": [
     {
       "title": "Physical Intelligence发布机器人基础模型π₁，以Qwen3-8B为底并纳入动作预训练",
@@ -54,16 +54,6 @@
       "score": 5
     },
     {
-      "title": "Ai2开源视觉语言模型Molmo 3，8B版11项能力超GPT-6 Astra",
-      "summary": "美国艾伦人工智能研究所（Ai2）发布并开源视觉语言模型Molmo 3，提供4B和8B两个版本，新增3D感知与定位能力，可估算物体距离、判断表面朝向、跨视角定位同一点并按文字描述定位分割物体。 🔗 阅读原文 via RoboHot · https://robohot.news/items/u7d7tstma3w0iq901ezdf8h64",
-      "source": "智东西",
-      "category": "机器人模型",
-      "link": "https://robohot.news/items/u7d7tstma3w0iq901ezdf8h64",
-      "original": "https://zhidx.com/p/617536.html",
-      "published": "Fri, 04 Dec 2026 11:15:11 GMT",
-      "score": 5
-    },
-    {
       "title": "自变量机器人发布XRZero-G1全身移动操作方案，不依赖真机演示数据",
       "summary": "自变量机器人发布新一代全身移动操作方案XRZero-G1，在目标任务后训练阶段不依赖真机演示，仅用人类穿戴便携设备录下的动作训练策略。团队在18项真实任务上做了740次真机测试，插电源、擦白板等任务平均成功率80.0%，六项桌面任务跨三款本体平均93.3%，八项全身移动任务配合少量人类纠错演示达到63.75%。 🔗 阅读原文 via RoboHot · https://robohot.news/items/p5sz6lrzllv0vfs4iyqmjzd7y",
       "source": "爱范儿",
@@ -102,6 +92,26 @@
       "original": "https://arxiv.org/abs/2608.17386",
       "published": "Tue, 08 Dec 2026 05:00:00 GMT",
       "score": 1
+    },
+    {
+      "title": "Narcissus：面向仿真到现实智能体演化的任意视频、任意机器人 real-to-sim 框架",
+      "summary": "Narcissus 是一个开源框架，可从普通机器人视频和已知机器人几何构建数字孪生，用于仿真到现实的智能体演化。它把快速物理与离线路径追踪相机光学解耦，并在同一无焊接摩擦求解器中统一刚体、弹性毛绒、线缆和薄片。在双臂 YAM 工作站上，失败驱动的规则演化在仿真中完成整板拼图，单次物理马赛克校准后可迁移到五个未见布局，且无安全停机或人工重置。 🔗 阅读原文 via RoboHot · https://robohot.news/items/s03lkck1jqatxm0jym30jnmog",
+      "source": "arXiv cs.RO",
+      "category": "论文",
+      "link": "https://robohot.news/items/s03lkck1jqatxm0jym30jnmog",
+      "original": "https://arxiv.org/abs/2612.26114",
+      "published": "Thu, 17 Dec 2026 05:00:00 GMT",
+      "score": 0
+    },
+    {
+      "title": "Ai2开源视觉语言模型Molmo 3，8B版11项能力超GPT-6 Astra",
+      "summary": "美国艾伦人工智能研究所（Ai2）发布并开源视觉语言模型Molmo 3，提供4B和8B两个版本，新增3D感知与定位能力，可估算物体距离、判断表面朝向、跨视角定位同一点并按文字描述定位分割物体。 🔗 阅读原文 via RoboHot · https://robohot.news/items/u7d7tstma3w0iq901ezdf8h64",
+      "source": "智东西",
+      "category": "机器人模型",
+      "link": "https://robohot.news/items/u7d7tstma3w0iq901ezdf8h64",
+      "original": "https://zhidx.com/p/617536.html",
+      "published": "Fri, 04 Dec 2026 11:15:11 GMT",
+      "score": 5
     },
     {
       "title": "Tether 发布 VisionPsy2 端侧视觉语言模型，850M 版本在 26 项基准上超过更大模型",
