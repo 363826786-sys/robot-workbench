@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-21 10:27",
+  "updated": "2026-12-22 12:03",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 40,
+  "count": 41,
   "items": [
+    {
+      "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+      "summary": "清华大学团队联合正行创新、Sharpa、腾讯 Robotics X 等20余家机构开源面向具身操作智能体的全实时动态操作评测基准 RUABench，包含73个动态任务配置，横跨家居、工业产线与实验室三大场景及四类机器人本体。 🔗 阅读原文 via RoboHot · https://robohot.news/items/lg01q12xp7vw6xrd8haiira7t",
+      "source": "量子位",
+      "category": "论文",
+      "link": "https://robohot.news/items/lg01q12xp7vw6xrd8haiira7t",
+      "original": "https://www.qbitai.com/2026/12/518311.html",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+    },
     {
       "title": "EgoCraft：将人类第一人称经验转化为机器人技能的 VLA 模型",
       "summary": "EgoCraft 提出一套自动化数据处理流程，将第一人称人类视频转化为包含视觉序列、VQA 对和动作轨迹的训练语料，并据此预训练视觉-语言-动作模型。该模型在超过 100,000 小时的第一人称人类视频上预训练，在 RoboCasa365 上平均成功率为 58.56%，在 RoboCasa GR1 Tabletop 上为 87.08%。 🔗 阅读原文 via RoboHot · https://robohot.news/items/zy4tts8ssmzuad39wk621qpcg",

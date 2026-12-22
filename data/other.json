@@ -1,8 +1,18 @@
 {
-  "updated": "2026-12-21 10:27",
+  "updated": "2026-12-22 12:03",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 24,
+  "count": 25,
   "items": [
+    {
+      "title": "OpenAI发布GPT-Ada：从零设计64位RISC-V CPU核，机器人任务成功率60.8%",
+      "summary": "OpenAI以邀请制预览形式向获批伙伴提供GPT-Ada，该模型可从零设计高性能64位RISC-V CPU核，合格设计平均估算吞吐量达参考核的5.0倍。在BEHAVIOR-1K 2026的100项日常家务任务中，GPT-Ada完整任务成功率为60.8%，高于GPT-6.3 Astra的40.4%。 🔗 阅读原文 via RoboHot · https://robohot.news/items/b0pm1b5n07lyo54l1uj586t13",
+      "source": "芯东西",
+      "category": "机器人模型",
+      "link": "https://robohot.news/items/b0pm1b5n07lyo54l1uj586t13",
+      "original": "https://zhidx.com/p/622438.html",
+      "published": "Mon, 21 Dec 2026 15:44:00 GMT",
+      "score": 5
+    },
     {
       "title": "Physical Intelligence发布机器人基础模型π₁，以Qwen3-8B为底并纳入动作预训练",
       "summary": "Physical Intelligence发布新一代机器人基础模型π₁，将机器人动作直接纳入多模态预训练阶段，基础模型从谷歌Gemma系列换成阿里Qwen3-8B纯语言模型。 🔗 阅读原文 via RoboHot · https://robohot.news/items/qqdn7gitav4s1hz44jco31d1f",
