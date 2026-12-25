@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22 12:03",
+  "updated": "2026-12-25 11:17",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 25,
+  "count": 26,
   "items": [
     {
       "title": "OpenAI发布GPT-Ada：从零设计64位RISC-V CPU核，机器人任务成功率60.8%",
@@ -62,6 +62,16 @@
       "original": "https://www.robotics247.com/article/black-forest-labs-acquires-mimic-robotics-in-nine-figure-deal",
       "published": "Thu, 10 Dec 2026 17:27:00 GMT",
       "score": 5
+    },
+    {
+      "title": "康耐视完成对RealSense的收购，交易对价约5亿美元",
+      "summary": "康耐视已完成对RealSense的收购，交易对价约5亿美元，全部以康耐视现有现金支付。RealSense将作为康耐视旗下独立品牌运营，继续由首席执行官Nadav Orbach领导，团队、产品、支持与合作关系保持不变。交割前面部认证产品线已分拆为独立公司，不在本次交易范围内。 🔗 阅读原文 via RoboHot · https://robohot.news/items/gz1eob85g8vygvumy82uwr7x4",
+      "source": "RealSense",
+      "category": "行业动态",
+      "link": "https://robohot.news/items/gz1eob85g8vygvumy82uwr7x4",
+      "original": "https://www.realsenseai.com/uncategorized/realsense-joins-cognex-advancing-the-future-of-3d-perception-and-physical-ai/",
+      "published": "Wed, 23 Dec 2026 15:21:17 GMT",
+      "score": 3
     },
     {
       "title": "自变量机器人发布XRZero-G1全身移动操作方案，不依赖真机演示数据",

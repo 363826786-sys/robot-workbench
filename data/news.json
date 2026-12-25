@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-22 12:03",
+  "updated": "2026-12-25 11:17",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 41,
+  "count": 46,
   "items": [
+    {
+      "title": "亮源新创发布通用机器人操作模型LightManip-0，宣称实现跨本体零样本泛化",
+      "summary": "亮源新创发布通用机器人操作模型LightManip-0，将动作编码为离散Token并纳入自回归模型，宣称可在机械臂、机器狗和人形机器人间零样本泛化。在三种双臂机器人的数字孪生评测中，同一模型平均任务成功率为43.8%，是最强对照模型的2.2倍。模型从预训练到发布用时两个多月，现已面向开发者和研究人员开放公测申请。 🔗 阅读原文 via RoboHot · https://robohot.news/items/q9jx3ddqa3o439g8o3at0k528",
+      "source": "量子位",
+      "category": "机器人模型",
+      "link": "https://robohot.news/items/q9jx3ddqa3o439g8o3at0k528",
+      "original": "https://www.qbitai.com/2026/12/519232.html",
+      "published": "Thu, 24 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "SIMON：面向人形机器人的智能体自改进运动合成",
+      "summary": "论文提出 SIMON，利用编码智能体的推理、工具使用与持续学习，以可编辑代码生成 50 Hz 全身运动程序，并通过物理验证器 HERO-S 执行、诊断失败并蒸馏技能。 🔗 阅读原文 via RoboHot · https://robohot.news/items/u2w9btfpas3an3ot4egtmucna",
+      "source": "arXiv cs.RO",
+      "category": "论文",
+      "link": "https://robohot.news/items/u2w9btfpas3an3ot4egtmucna",
+      "original": "https://arxiv.org/abs/2612.35514",
+      "published": "Tue, 22 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "title": "DexWLA：面向智能体式灵巧操作的具身基础模型",
+      "summary": "Sharpa 提出 DexWLA 具身基础模型，与通用 VLM 组成两层架构，分别负责语义推理和反应式物理控制。该模型支持多粒度指令跟随、异构数据整合与全模态世界建模，在 32k 小时第一人称视频预训练下，灵巧手任务的扩展收益是平行夹爪任务的 2.4 倍。 🔗 阅读原文 via RoboHot · https://robohot.news/items/b5clqr10lzj7jrck6h3ut38kc",
+      "source": "arXiv cs.RO",
+      "category": "论文",
+      "link": "https://robohot.news/items/b5clqr10lzj7jrck6h3ut38kc",
+      "original": "https://arxiv.org/abs/2612.35449",
+      "published": "Tue, 22 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "title": "Figure 推出 The Loop：400 台机器人开展车队规模真实世界强化学习",
+      "summary": "Figure 推出 The Loop 研究设施，400 台人形机器人在家庭式水槽与洗碗机工位持续执行洗碗和装载洗碗机任务，从自身试错中学习。每五分钟，全部 400 台机器人将成功与失败经验上传至同一处，用于微调其最大模型，更新后的策略再通过空中下载发回车队。Figure 表示，该设施可将车队分组并行测试不同学习算法与奖励设置，以在真实世界中开展受控强化学习实验。 🔗 阅读原文 via RoboHot · https://robohot.news/items/cyn9dyo3ydlhwr4r9p7b5fhdw",
+      "source": "Figure AI",
+      "category": "论文",
+      "link": "https://robohot.news/items/cyn9dyo3ydlhwr4r9p7b5fhdw",
+      "original": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "published": "Tue, 22 Dec 2026 00:00:00 GMT"
+    },
     {
       "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
       "summary": "清华大学团队联合正行创新、Sharpa、腾讯 Robotics X 等20余家机构开源面向具身操作智能体的全实时动态操作评测基准 RUABench，包含73个动态任务配置，横跨家居、工业产线与实验室三大场景及四类机器人本体。 🔗 阅读原文 via RoboHot · https://robohot.news/items/lg01q12xp7vw6xrd8haiira7t",
@@ -13,8 +49,8 @@
       "published": "Mon, 21 Dec 2026 00:00:00 GMT"
     },
     {
-      "title": "EgoCraft：将人类第一人称经验转化为机器人技能的 VLA 模型",
-      "summary": "EgoCraft 提出一套自动化数据处理流程，将第一人称人类视频转化为包含视觉序列、VQA 对和动作轨迹的训练语料，并据此预训练视觉-语言-动作模型。该模型在超过 100,000 小时的第一人称人类视频上预训练，在 RoboCasa365 上平均成功率为 58.56%，在 RoboCasa GR1 Tabletop 上为 87.08%。 🔗 阅读原文 via RoboHot · https://robohot.news/items/zy4tts8ssmzuad39wk621qpcg",
+      "title": "EgoCraft：将人类第一人称视频经验转化为机器人技能的 VLA 模型",
+      "summary": "EgoCraft 是一个基于超过 10 万小时第一人称人类视频预训练的视觉-语言-动作模型（VLA），配套自动化数据处理流程，将原始录像转化为视觉序列、VQA 对和动作轨迹等多维监督语料。模型采用统一架构联合学习视觉动态、语言 grounding 与操作，在 RoboCasa365 上平均成功率为 58.56%，在 RoboCasa GR1 Tabletop 上为 87.08%。 🔗 阅读原文 via RoboHot · https://robohot.news/items/zy4tts8ssmzuad39wk621qpcg",
       "source": "arXiv cs.RO",
       "category": "论文",
       "link": "https://robohot.news/items/zy4tts8ssmzuad39wk621qpcg",
@@ -127,6 +163,15 @@
       "link": "https://robohot.news/items/y3hi5zmti9hm1mlxvm8lmqi9a",
       "original": "https://arxiv.org/abs/2611.34778",
       "published": "Tue, 08 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "title": "EgoCraft：将人类第一人称经验转化为机器人技能的 VLA 模型",
+      "summary": "EgoCraft 提出一套自动化数据处理流程，将第一人称人类视频转化为包含视觉序列、VQA 对和动作轨迹的训练语料，并据此预训练视觉-语言-动作模型。该模型在超过 100,000 小时的第一人称人类视频上预训练，在 RoboCasa365 上平均成功率为 58.56%，在 RoboCasa GR1 Tabletop 上为 87.08%。 🔗 阅读原文 via RoboHot · https://robohot.news/items/zy4tts8ssmzuad39wk621qpcg",
+      "source": "arXiv cs.RO",
+      "category": "论文",
+      "link": "https://robohot.news/items/zy4tts8ssmzuad39wk621qpcg",
+      "original": "https://arxiv.org/abs/2612.29351",
+      "published": "Fri, 18 Dec 2026 05:00:00 GMT"
     },
     {
       "title": "LoopVLN提出双脑架构，耦合推理与VLA执行循环用于视觉语言导航",
