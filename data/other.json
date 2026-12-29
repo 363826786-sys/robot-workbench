@@ -1,8 +1,18 @@
 {
-  "updated": "2026-12-25 11:17",
+  "updated": "2026-12-29 12:48",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 26,
+  "count": 28,
   "items": [
+    {
+      "title": "高擎动力发布新一代关节模组，扭矩密度、力控精度等核心指标提升",
+      "summary": "高擎动力发布新一代关节模组，推出5款全新模组并同步升级10余款，堵转扭矩最高提升33%。全系力矩控制精度达±5%，控制频率提升至5000 Hz、响应低至45 μs，支持12–60 V宽压输入。量产模组通过120天额定工况连续测试，并配套开源机械臂与ROS 2、LeRobot支持。 🔗 阅读原文 via RoboHot · https://robohot.news/items/hlw2hjp51vljnb6ohlew5n66c",
+      "source": "高擎动力",
+      "category": "机器人产品",
+      "link": "https://robohot.news/items/hlw2hjp51vljnb6ohlew5n66c",
+      "original": "https://www.hightorque.cn/news/%e9%ab%98%e6%93%8e%e6%96%b0%e4%b8%80%e4%bb%a3%e5%85%b3%e8%8a%82%e6%a8%a1%e7%bb%84%e5%8f%91%e5%b8%83%ef%bc%8c%e6%89%ad%e7%9f%a9%e5%af%86%e5%ba%a6%e3%80%81%e5%8a%9b%e6%8e%a7%e7%b2%be%e5%ba%a6%e7%ad%89",
+      "published": "Fri, 25 Dec 2026 07:51:22 GMT",
+      "score": 5
+    },
     {
       "title": "OpenAI发布GPT-Ada：从零设计64位RISC-V CPU核，机器人任务成功率60.8%",
       "summary": "OpenAI以邀请制预览形式向获批伙伴提供GPT-Ada，该模型可从零设计高性能64位RISC-V CPU核，合格设计平均估算吞吐量达参考核的5.0倍。在BEHAVIOR-1K 2026的100项日常家务任务中，GPT-Ada完整任务成功率为60.8%，高于GPT-6.3 Astra的40.4%。 🔗 阅读原文 via RoboHot · https://robohot.news/items/b0pm1b5n07lyo54l1uj586t13",
@@ -81,6 +91,16 @@
       "link": "https://robohot.news/items/p5sz6lrzllv0vfs4iyqmjzd7y",
       "original": "https://www.ifanr.com/1702040?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
       "published": "Thu, 17 Dec 2026 03:00:46 GMT",
+      "score": 3
+    },
+    {
+      "title": "RoboScience 机器科学发布新一代 RoboMirage 通用仿真物理引擎",
+      "summary": "RoboScience 机器科学发布新一代 RoboMirage 通用仿真物理引擎，以连续介质力学为基础，用同一底层求解器统一处理刚体与可变形物体的接触。官方实测显示，硬质 PLA 指尖 458 次抓取的一致率为 95.9%，柔性 TPU 指尖 410 次抓取的一致率为 89.0%；在单张 RTX PRO 6000 上，柔性 TPU 场景平均帧率为 106.7 FPS。 🔗 阅读原文 via RoboHot · https://robohot.news/items/j0bm8g7hfnwuc18s2e4k8omer",
+      "source": "机器科学",
+      "category": "机器人产品",
+      "link": "https://robohot.news/items/j0bm8g7hfnwuc18s2e4k8omer",
+      "original": "https://www.robosci.com/roboscience-%e6%9c%ba%e5%99%a8%e7%a7%91%e5%ad%a6%e5%8f%91%e5%b8%83%e5%85%a8%e6%96%b0%e4%b8%80%e4%bb%a3-robomirage-%e9%80%9a%e7%94%a8%e4%bb%bf%e7%9c%9f%e7%89%a9%e7%90%86%e5%bc%95%e6%93%8e%ef%bc%8c/",
+      "published": "Thu, 10 Dec 2026 08:03:38 GMT",
       "score": 3
     },
     {

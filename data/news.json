@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-25 11:17",
+  "updated": "2026-12-29 12:48",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 46,
+  "count": 50,
   "items": [
+    {
+      "title": "原力灵机发布并开源通用具身模型DM1-Flash",
+      "summary": "原力灵机正式发布并开源通用机器人基础模型DM1-Flash，模型拥有50亿参数，由约40亿参数的视觉语言主干和约8亿参数的动作专家组成。官方零样本真机评测覆盖178项任务、534次试验，整体成功率62.92%，较上一代DM0.5的24.16%提升38.76个百分点。模型权重与推理代码已在GitHub和Hugging Face开源。 🔗 阅读原文 via RoboHot · https://robohot.news/items/vmukrdr29ocmchtboda14m2xd",
+      "source": "雷科技",
+      "category": "机器人模型",
+      "link": "https://robohot.news/items/vmukrdr29ocmchtboda14m2xd",
+      "original": "https://www.leikeji.com/article/81419",
+      "published": "Mon, 28 Dec 2026 08:51:07 GMT"
+    },
     {
       "title": "亮源新创发布通用机器人操作模型LightManip-0，宣称实现跨本体零样本泛化",
       "summary": "亮源新创发布通用机器人操作模型LightManip-0，将动作编码为离散Token并纳入自回归模型，宣称可在机械臂、机器狗和人形机器人间零样本泛化。在三种双臂机器人的数字孪生评测中，同一模型平均任务成功率为43.8%，是最强对照模型的2.2倍。模型从预训练到发布用时两个多月，现已面向开发者和研究人员开放公测申请。 🔗 阅读原文 via RoboHot · https://robohot.news/items/q9jx3ddqa3o439g8o3at0k528",
@@ -11,6 +20,24 @@
       "link": "https://robohot.news/items/q9jx3ddqa3o439g8o3at0k528",
       "original": "https://www.qbitai.com/2026/12/519232.html",
       "published": "Thu, 24 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "WEDex：前沿模型能否在真实世界控制两只灵巧手",
+      "summary": "WEDex 是一个真实世界基准，让前沿模型通过统一接口控制带两只五指手的双臂机器人，在 33 项任务、4,305 次试验中评测七个模型。表现最好的 GPT-6.3 Astra 成功率为 45.2%，最弱模型为 4.8%，且最佳模型仅在 5 项任务上十次全部成功。在 19 项核心任务上，去掉深度感知未降低成功率，同时去掉标定则下降 10.8 个百分点，去掉手部姿态库平均下降 6.8 个百分点。 🔗 阅读原文 via RoboHot · https://robohot.news/items/j90b292obysf0w0d5zwequdcz",
+      "source": "HuggingFace Daily Papers",
+      "category": "论文",
+      "link": "https://robohot.news/items/j90b292obysf0w0d5zwequdcz",
+      "original": "https://huggingface.co/papers/2612.40532",
+      "published": "Thu, 24 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "RoboScience机器科学具身物流方案落地头部电商前置仓，任务成功率99%+",
+      "summary": "RoboScience机器科学具身物流解决方案正式落地某头部电商物流平台前置仓，机器人连续完成接单、导航、抓取、投框打包全流程，全程任务成功率达99%+。方案可操作数千个SKU，在左右间隙小于6厘米、前后零间隙的货架中最大抓取深度达0.5米，3小时连续作业抓取超过100件商品，单次续航6到8小时。其自研Visics具身大模型支持零样本泛化，并具备手内操作、外部灵巧性和精准力控能力。 🔗 阅读原文 via RoboHot · https://robohot.news/items/ywuz2lf6jm22l5qbvx0sewhbb",
+      "source": "机器科学",
+      "category": "行业动态",
+      "link": "https://robohot.news/items/ywuz2lf6jm22l5qbvx0sewhbb",
+      "original": "https://www.robosci.com/%e6%b5%b7%e9%87%8fsku%e3%80%8199%e4%bb%bb%e5%8a%a1%e6%88%90%e5%8a%9f%e7%8e%87%ef%bc%81roboscience%e6%9c%ba%e5%99%a8%e7%a7%91%e5%ad%a6%e5%85%b7%e8%ba%ab%e7%89%a9%e6%b5%81%e8%a7%a3%e5%86%b3%e6%96%b9/",
+      "published": "Wed, 23 Dec 2026 10:11:00 GMT"
     },
     {
       "title": "SIMON：面向人形机器人的智能体自改进运动合成",
@@ -56,6 +83,15 @@
       "link": "https://robohot.news/items/zy4tts8ssmzuad39wk621qpcg",
       "original": "https://arxiv.org/abs/2612.29351",
       "published": "Fri, 18 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "title": "HKEAILab、SEER Robotics 与 Open Something 提出人形机器人全身控制器 SHADOW",
+      "summary": "香港具身智能实验室（HKEAILab）、SEER Robotics 与 Open Something 联合提出人形机器人全身运动通用控制器 SHADOW，论文见 https://arxiv.org/abs/2612.18505。 🔗 阅读原文 via RoboHot · https://robohot.news/items/agh6eu2ejy9vh3oly6gz4exre",
+      "source": "仙工智能",
+      "category": "论文",
+      "link": "https://robohot.news/items/agh6eu2ejy9vh3oly6gz4exre",
+      "original": "https://seer-robotics.ai/media/393",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
     },
     {
       "title": "Agility Robotics 披露上市融资、客户部署与 Digit 5 进展",
