@@ -1,8 +1,18 @@
 {
-  "updated": "2026-12-29 12:48",
+  "updated": "2026-12-30 11:38",
   "source": "RoboHot RSS https://robohot.news/feed.xml",
-  "count": 28,
+  "count": 31,
   "items": [
+    {
+      "title": "Dexmal DM1-Flash 能否在 Hiwonder NexArm 和 SO-ARM101 上运行",
+      "summary": "Dexmal 于 12 月 28 日发布 5B 参数的机器人基础模型 DM1-Flash，其推理服务器内置 so101、nexarm 和 so101_nexarm 三个机器人配置，但 Hiwonder 尚未在其机械臂上测试该模型。 🔗 阅读原文 via RoboHot · https://robohot.news/items/vnogmfxzu3ojxv18gp883y6ak",
+      "source": "幻尔科技",
+      "category": "教程",
+      "link": "https://robohot.news/items/vnogmfxzu3ojxv18gp883y6ak",
+      "original": "https://www.hiwonder.com/blogs/news/dexmal-dm1-flash-nexarm-so-arm101",
+      "published": "Tue, 29 Dec 2026 08:52:10 GMT",
+      "score": 5
+    },
     {
       "title": "高擎动力发布新一代关节模组，扭矩密度、力控精度等核心指标提升",
       "summary": "高擎动力发布新一代关节模组，推出5款全新模组并同步升级10余款，堵转扭矩最高提升33%。全系力矩控制精度达±5%，控制频率提升至5000 Hz、响应低至45 μs，支持12–60 V宽压输入。量产模组通过120天额定工况连续测试，并配套开源机械臂与ROS 2、LeRobot支持。 🔗 阅读原文 via RoboHot · https://robohot.news/items/hlw2hjp51vljnb6ohlew5n66c",
@@ -72,6 +82,26 @@
       "original": "https://www.robotics247.com/article/black-forest-labs-acquires-mimic-robotics-in-nine-figure-deal",
       "published": "Thu, 10 Dec 2026 17:27:00 GMT",
       "score": 5
+    },
+    {
+      "title": "1X公布NEO交付计划：2026年先交付亲友，2027年面向开发者",
+      "summary": "1X公布NEO交付分三阶段推进：2026年已向团队亲友交付预订单，2027年起面向开发者，普通家庭阶段时间待公布。截至2026年12月，NEO的完整产品体验已完全自主运行，1X World Model与导航栈均部署在机器人本体上，不再以远程操作为核心。任务成功率仍随复杂度和环境变化，后续重点是提升可靠性并用真实世界强化学习扩展能力。 🔗 阅读原文 via RoboHot · https://robohot.news/items/xg96bhm5hculxu49wwf5fxgga",
+      "source": "1X Technologies",
+      "category": "行业动态",
+      "link": "https://robohot.news/items/xg96bhm5hculxu49wwf5fxgga",
+      "original": "https://www.1x.tech/discover/1x-delivery-update",
+      "published": "Tue, 29 Dec 2026 17:00:00 GMT",
+      "score": 3
+    },
+    {
+      "title": "1X 发布 2026 年度更新：NEO 首批交付 Friends & Family，产品转向端到端自主",
+      "summary": "1X 宣布 NEO 已开始向预购用户交付，首批于本月交付给公司 Friends & Family，后续将依次面向开发者与普通用户。公司称已从核心产品中移除远程操作（Expert Mode），NEO 现由机载 1X World Model 与导航栈驱动，可进入新空间建图、导航、对话并尝试执行任务。 🔗 阅读原文 via RoboHot · https://robohot.news/items/n9i1ajb40b6n2a2kkpgra45o9",
+      "source": "1X Technologies",
+      "category": "行业动态",
+      "link": "https://robohot.news/items/n9i1ajb40b6n2a2kkpgra45o9",
+      "original": "https://www.1x.tech/discover/1x-2026-update",
+      "published": "Tue, 29 Dec 2026 17:00:00 GMT",
+      "score": 3
     },
     {
       "title": "康耐视完成对RealSense的收购，交易对价约5亿美元",
